@@ -1,0 +1,826 @@
+{
+  "ultima_actualizacion": "2026-12-30 21:25",
+  "moneda": "COP",
+  "tiendas": [
+    "carulla",
+    "jumbo"
+  ],
+  "ingredientes": [
+    {
+      "id": "huevos_aa",
+      "nombre": "Huevos AA",
+      "categoria": "proteinas",
+      "unidad_base": "unidad",
+      "precios": {
+        "carulla": {
+          "presentacion": 30,
+          "precio_regular": 17900,
+          "precio_oferta": null,
+          "precio_por_unidad": 596.6667,
+          "marca": "SMN",
+          "producto": "Huevos AA SMN rojo (30  und)"
+        },
+        "jumbo": {
+          "presentacion": 30,
+          "precio_regular": 18690,
+          "precio_oferta": null,
+          "precio_por_unidad": 623.0,
+          "marca": "CUISINE & CO NBE MP",
+          "producto": "Huevos AA rojos Cuisine&Co x30und"
+        }
+      }
+    },
+    {
+      "id": "pechuga_pollo",
+      "nombre": "Pechuga de pollo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 15900,
+          "precio_oferta": 12720,
+          "precio_por_unidad": 12.72,
+          "marca": "EL BUCANERO",
+          "producto": "Pechuga de pollo EL BUCANERO marinada"
+        },
+        "jumbo": {
+          "presentacion": 1200,
+          "precio_regular": 22980,
+          "precio_oferta": null,
+          "precio_por_unidad": 19.15,
+          "marca": "CENCOSUD",
+          "producto": "Pechuga de Pollo con Piel x1200g"
+        }
+      }
+    },
+    {
+      "id": "carne_molida",
+      "nombre": "Carne molida de res",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 16900,
+          "precio_oferta": 13520,
+          "precio_por_unidad": 27.04,
+          "marca": "TAEQ",
+          "producto": "Carne molida de pollo TAEQ fresca (500  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 17980,
+          "precio_oferta": 15283,
+          "precio_por_unidad": 30.566,
+          "marca": "CENCOSUD",
+          "producto": "Carne Molida de Res"
+        }
+      }
+    },
+    {
+      "id": "atun_lata",
+      "nombre": "Atún en lata",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 110,
+          "precio_regular": 6700,
+          "precio_oferta": null,
+          "precio_por_unidad": 60.9091,
+          "marca": "OCEAN GOLD",
+          "producto": "Atún OCEAN GOLD lomitos en aceite de girasol (110.5  gr)"
+        },
+        "jumbo": {
+          "presentacion": 480,
+          "precio_regular": 22090,
+          "precio_oferta": null,
+          "precio_por_unidad": 46.0208,
+          "marca": "ISABEL",
+          "producto": "Atún Isabel Lomitos Aceite Girasol 3Unidades 480g"
+        }
+      }
+    },
+    {
+      "id": "jamon_pollo",
+      "nombre": "Jamón de pollo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 750,
+          "precio_regular": 43900,
+          "precio_oferta": 26340,
+          "precio_por_unidad": 35.12,
+          "marca": "PORCHI",
+          "producto": "Cena PORCHI medallones de pollo + jamón de pavo (750  gr)"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 13190,
+          "precio_oferta": null,
+          "precio_por_unidad": 32.975,
+          "marca": "KIMBY",
+          "producto": "Jamón Kimby mixto pollo cerdo x22und x400g pn"
+        }
+      }
+    },
+    {
+      "id": "queso_campesino",
+      "nombre": "Queso campesino",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 15450,
+          "precio_oferta": null,
+          "precio_por_unidad": 34.3333,
+          "marca": "LA MARIA",
+          "producto": "Queso LA MARIA campesino   (450  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 25990,
+          "precio_oferta": null,
+          "precio_por_unidad": 25.99,
+          "marca": "LOS PINOS",
+          "producto": "Queso campesino Los Pinos bloque x1000g"
+        }
+      }
+    },
+    {
+      "id": "tilapia_filete",
+      "nombre": "Filete de tilapia",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 19300,
+          "precio_oferta": 15440,
+          "precio_por_unidad": 30.88,
+          "marca": "SM",
+          "producto": "Filete de tilapia o mojarra  fresco"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 26990,
+          "precio_oferta": 21593,
+          "precio_por_unidad": 43.1855,
+          "marca": "ANCLA Y VIENTO S.A.S",
+          "producto": "Filete de Tilapia Nacional"
+        }
+      }
+    },
+    {
+      "id": "arroz_blanco",
+      "nombre": "Arroz blanco",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 5000,
+          "precio_regular": 16900,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.38,
+          "marca": "FRESCAMPO",
+          "producto": "Arroz FRESCAMPO blanco (5000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 3000,
+          "precio_regular": 9890,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.2967,
+          "marca": "MAXIMA",
+          "producto": "Arroz Máxima Blanco x3000grs"
+        }
+      }
+    },
+    {
+      "id": "pasta_spaghetti",
+      "nombre": "Pasta spaghetti",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 8040,
+          "precio_oferta": 5350,
+          "precio_por_unidad": 5.35,
+          "marca": "DORIA",
+          "producto": "Pastas DORIA spaghetti clásico (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 5290,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.29,
+          "marca": "PUGLIESE",
+          "producto": "Pasta spaghetti Pugliese x1000g"
+        }
+      }
+    },
+    {
+      "id": "papa_pastusa",
+      "nombre": "Papa pastusa",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 2500,
+          "precio_regular": 16460,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.584,
+          "marca": "CARULLA",
+          "producto": "PAPA PASTUSA CARULLA 2500  gr"
+        },
+        "jumbo": {
+          "presentacion": 5000,
+          "precio_regular": 33380,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.676,
+          "marca": "MAXIMA MP",
+          "producto": "Papa pastusa x5000gr"
+        }
+      }
+    },
+    {
+      "id": "platano_maduro",
+      "nombre": "Plátano maduro",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 2460,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.46,
+          "marca": "SM",
+          "producto": "Platano Maduro Caru   1 und"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 9780,
+          "precio_oferta": null,
+          "precio_por_unidad": 19.56,
+          "marca": "CENCOSUD",
+          "producto": "Plátano Maduro x 500gr"
+        }
+      }
+    },
+    {
+      "id": "arepa_blanca",
+      "nombre": "Arepa blanca",
+      "categoria": "carbohidratos",
+      "unidad_base": "unidad",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 2400,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.3333,
+          "marca": "DONA LUCHITA",
+          "producto": "Arepas amarillas DONA LUCHITA arepa de maíz sancochado (450  gr)"
+        },
+        "jumbo": {
+          "presentacion": 12,
+          "precio_regular": 11090,
+          "precio_oferta": null,
+          "precio_por_unidad": 924.1667,
+          "marca": "SARY",
+          "producto": "Arepa de Maíz Crunch Microondas Sary x12 Und x360grs"
+        }
+      }
+    },
+    {
+      "id": "pan_tajado",
+      "nombre": "Pan tajado blanco",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 2990,
+          "precio_oferta": 2980,
+          "precio_por_unidad": 6.6222,
+          "marca": "FRESCAMPO",
+          "producto": "Pan tajado FRESCAMPO blanco (450  gr)"
+        },
+        "jumbo": {
+          "presentacion": 380,
+          "precio_regular": 3890,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.2368,
+          "marca": "MAXIMA MP",
+          "producto": "Pan Máxima tajado blanco x380g"
+        }
+      }
+    },
+    {
+      "id": "frijol_cargamanto",
+      "nombre": "Fríjoles",
+      "categoria": "granos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 6700,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.4,
+          "marca": "ABURRA",
+          "producto": "Frijol ABURRA cargamanto importado (500  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 12990,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.99,
+          "marca": "CUISINE & CO NBE MP",
+          "producto": "Frijol Cuisine&Co cargamanto rojo x1000g"
+        }
+      }
+    },
+    {
+      "id": "lentejas",
+      "nombre": "Lentejas",
+      "categoria": "granos",
+      "unidad_base": "g",
+      "precios": {
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 2750,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.5,
+          "marca": "DIANA",
+          "producto": "Lenteja Diana x500g"
+        }
+      }
+    },
+    {
+      "id": "arveja_seca",
+      "nombre": "Arveja seca",
+      "categoria": "granos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 3700,
+          "precio_oferta": 3250,
+          "precio_por_unidad": 3.25,
+          "marca": "FRESCAMPO",
+          "producto": "Arveja FRESCAMPO verde (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 14980,
+          "precio_oferta": null,
+          "precio_por_unidad": 37.45,
+          "marca": "PROPAPAS",
+          "producto": "Arveja Verde Bandeja x400g"
+        }
+      }
+    },
+    {
+      "id": "tomate_chonto",
+      "nombre": "Tomate chonto",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 1600,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.6,
+          "marca": "SM",
+          "producto": "Tomate Chonto   1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.99,
+          "marca": "CENCOSUD",
+          "producto": "Tomate chonto"
+        }
+      }
+    },
+    {
+      "id": "cebolla_larga",
+      "nombre": "Cebolla larga",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 4620,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.24,
+          "marca": "SM",
+          "producto": "Cebolla Junca C  500  gr"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 5280,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.56,
+          "marca": "CENCOSUD",
+          "producto": "Cebolla Larga Malla x 500gr"
+        }
+      }
+    },
+    {
+      "id": "cebolla_cabezona",
+      "nombre": "Cebolla cabezona blanca",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 1720,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.72,
+          "marca": "SM",
+          "producto": "Cebolla Blanca   1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.99,
+          "marca": "CENCOSUD",
+          "producto": "Cebolla Cabezona"
+        }
+      }
+    },
+    {
+      "id": "zanahoria",
+      "nombre": "Zanahoria",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 2140,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.14,
+          "marca": "SM",
+          "producto": "Zanahoria   1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 980,
+          "precio_oferta": null,
+          "precio_por_unidad": 0.98,
+          "marca": "A GRANEL",
+          "producto": "Zanahoria"
+        }
+      }
+    },
+    {
+      "id": "ajo",
+      "nombre": "Ajo",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 250,
+          "precio_regular": 14400,
+          "precio_oferta": null,
+          "precio_por_unidad": 57.6,
+          "marca": "EL NOGAL",
+          "producto": "AJONJOLI DESHIDRATADO EL NOGAL 250  gr"
+        },
+        "jumbo": {
+          "presentacion": 200,
+          "precio_regular": 22990,
+          "precio_oferta": null,
+          "precio_por_unidad": 114.95,
+          "marca": "CUISINART",
+          "producto": "Recipiente para Ajos Fresco Cuisinart"
+        }
+      }
+    },
+    {
+      "id": "pimenton",
+      "nombre": "Pimentón rojo",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 7260,
+          "precio_oferta": null,
+          "precio_por_unidad": 16.1333,
+          "marca": "SM",
+          "producto": "PIMENTON ROJO SELECTO   450  gr"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 10280,
+          "precio_oferta": null,
+          "precio_por_unidad": 20.56,
+          "marca": "CENCOSUD",
+          "producto": "Pimentones rojos y verdes x500g"
+        }
+      }
+    },
+    {
+      "id": "cilantro",
+      "nombre": "Cilantro",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 100,
+          "precio_regular": 3380,
+          "precio_oferta": null,
+          "precio_por_unidad": 33.8,
+          "marca": "SM",
+          "producto": "CILANTRO  100  gr"
+        },
+        "jumbo": {
+          "presentacion": 100,
+          "precio_regular": 1650,
+          "precio_oferta": null,
+          "precio_por_unidad": 16.5,
+          "marca": "CENCOSUD",
+          "producto": "Cilantro x 100gr"
+        }
+      }
+    },
+    {
+      "id": "lechuga",
+      "nombre": "Lechuga batavia",
+      "categoria": "verduras",
+      "unidad_base": "unidad",
+      "precios": {
+        "carulla": {
+          "presentacion": 1,
+          "precio_regular": 3360,
+          "precio_oferta": null,
+          "precio_por_unidad": 3360.0,
+          "marca": "SM",
+          "producto": "Lechuga Batavia  1  und"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 6980,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.96,
+          "marca": "CENCOSUD",
+          "producto": "Lechuga Batavia x 500 gr"
+        }
+      }
+    },
+    {
+      "id": "banano",
+      "nombre": "Banano criollo",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 5180,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.36,
+          "marca": "CENCOSUD",
+          "producto": "Banano criollo x 500gr"
+        }
+      }
+    },
+    {
+      "id": "limon",
+      "nombre": "Limón tahití",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 360,
+          "precio_oferta": null,
+          "precio_por_unidad": 0.36,
+          "marca": "SM",
+          "producto": "Limón Tahití  1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.99,
+          "marca": "CENCOSUD",
+          "producto": "Limón Tahití"
+        }
+      }
+    },
+    {
+      "id": "papaya",
+      "nombre": "Papaya",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1500,
+          "precio_regular": 9440,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.2933,
+          "marca": "SM",
+          "producto": "Papaya Común   1  und"
+        },
+        "jumbo": {
+          "presentacion": 1500,
+          "precio_regular": 4980,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.32,
+          "marca": "CENCOSUD",
+          "producto": "Papaya melona x 2kgr"
+        }
+      }
+    },
+    {
+      "id": "leche_entera",
+      "nombre": "Leche entera",
+      "categoria": "lacteos",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 900,
+          "precio_regular": 3150,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.5,
+          "marca": "FRESCAMPO",
+          "producto": "Leche FRESCAMPO entera UHT bolsa (900  ml)"
+        },
+        "jumbo": {
+          "presentacion": 900,
+          "precio_regular": 3490,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.8778,
+          "marca": "MAXIMA MP",
+          "producto": "Leche Entera Máxima Bolsa x900ml"
+        }
+      }
+    },
+    {
+      "id": "avena_hojuelas",
+      "nombre": "Avena en hojuelas",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1100,
+          "precio_regular": 8400,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.6364,
+          "marca": "TONING",
+          "producto": "Oferta Avena Hojuelas Natural TONING 1100  gr"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 5340,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.35,
+          "marca": "QUAKER",
+          "producto": "Avena Quaker hojuelas x400g"
+        }
+      }
+    },
+    {
+      "id": "yogur_natural",
+      "nombre": "Yogur natural",
+      "categoria": "lacteos",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 19800,
+          "precio_oferta": 15840,
+          "precio_por_unidad": 15.84,
+          "marca": "FINESSE",
+          "producto": "Yogurt FINESSE natural botella (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 5090,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.09,
+          "marca": "BABYGU",
+          "producto": "Yogurt Baby Gü natural x113g"
+        }
+      }
+    },
+    {
+      "id": "mantequilla",
+      "nombre": "Mantequilla",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 125,
+          "precio_regular": 7100,
+          "precio_oferta": null,
+          "precio_por_unidad": 56.8,
+          "marca": "FRESCAMPO",
+          "producto": "Mantequilla FRESCAMPO con sal (125  gr)"
+        },
+        "jumbo": {
+          "presentacion": 480,
+          "precio_regular": 33590,
+          "precio_oferta": null,
+          "precio_por_unidad": 69.9792,
+          "marca": "SAN MARTIN",
+          "producto": "Mantequilla San Martin artesanal con sal rosada del Himalaya x480g"
+        }
+      }
+    },
+    {
+      "id": "aceite_vegetal",
+      "nombre": "Aceite vegetal",
+      "categoria": "despensa",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 14200,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.2,
+          "marca": "MAZORCA DE ORO",
+          "producto": "Aceite MAZORCA DE ORO vegetal multiusos (1000  ml)"
+        },
+        "jumbo": {
+          "presentacion": 3000,
+          "precio_regular": 22890,
+          "precio_oferta": 19490,
+          "precio_por_unidad": 6.4967,
+          "marca": "CUISINE & CO NBE MP",
+          "producto": "Aceite Cuisine&Co Mezcla Vegetal x3000Ml"
+        }
+      }
+    },
+    {
+      "id": "sal_refinada",
+      "nombre": "Sal refinada",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.99,
+          "marca": "REFISAL",
+          "producto": "Sal REFISAL alta pureza  (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 2950,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.95,
+          "marca": "REFISAL",
+          "producto": "Sal Refisal bolsa x1000g"
+        }
+      }
+    },
+    {
+      "id": "panela",
+      "nombre": "Panela",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 7200,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.2,
+          "marca": "EL TREBOL",
+          "producto": "PANELA ATADO EL TREBOL 1000  gr"
+        }
+      }
+    },
+    {
+      "id": "salsa_tomate",
+      "nombre": "Salsa de tomate",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 15800,
+          "precio_oferta": 9990,
+          "precio_por_unidad": 9.99,
+          "marca": "BARY",
+          "producto": "Salsa de tomate BARY doy pack (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 14970,
+          "precio_oferta": 11976,
+          "precio_por_unidad": 11.976,
+          "marca": "SAN JORGE",
+          "producto": "Salsa Tomate San Jorge Doy Pack X 1000g"
+        }
+      }
+    }
+  ]
+}
