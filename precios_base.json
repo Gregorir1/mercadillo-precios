@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-30 21:25",
+  "ultima_actualizacion": "2026-12-31 02:37",
   "moneda": "COP",
   "tiendas": [
     "carulla",
@@ -61,12 +61,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 500,
-          "precio_regular": 16900,
-          "precio_oferta": 13520,
-          "precio_por_unidad": 27.04,
-          "marca": "TAEQ",
-          "producto": "Carne molida de pollo TAEQ fresca (500  gr)"
+          "presentacion": 450,
+          "precio_regular": 13650,
+          "precio_oferta": null,
+          "precio_por_unidad": 30.3333,
+          "marca": "FRESCAMPO",
+          "producto": "Molida de res FRESCAMPO fresca (450  gr)"
         },
         "jumbo": {
           "presentacion": 500,
@@ -109,12 +109,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 750,
+          "presentacion": 500,
           "precio_regular": 43900,
           "precio_oferta": 26340,
-          "precio_por_unidad": 35.12,
+          "precio_por_unidad": 52.68,
           "marca": "PORCHI",
-          "producto": "Cena PORCHI medallones de pollo + jamón de pavo (750  gr)"
+          "producto": "Jamón PORCHI de pollo con finas hierbas (500  gr)"
         },
         "jumbo": {
           "presentacion": 400,
@@ -253,10 +253,10 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
+          "presentacion": 300,
           "precio_regular": 2460,
           "precio_oferta": null,
-          "precio_por_unidad": 2.46,
+          "precio_por_unidad": 8.2,
           "marca": "SM",
           "producto": "Platano Maduro Caru   1 und"
         },
@@ -285,12 +285,12 @@
           "producto": "Arepas amarillas DONA LUCHITA arepa de maíz sancochado (450  gr)"
         },
         "jumbo": {
-          "presentacion": 12,
-          "precio_regular": 11090,
+          "presentacion": 5,
+          "precio_regular": 4390,
           "precio_oferta": null,
-          "precio_por_unidad": 924.1667,
-          "marca": "SARY",
-          "producto": "Arepa de Maíz Crunch Microondas Sary x12 Und x360grs"
+          "precio_por_unidad": 878.0,
+          "marca": "DOÑA LUCHA",
+          "producto": "Arepas Doña Lucha Maíz Integral x5un. x450g"
         }
       }
     },
@@ -348,13 +348,21 @@
       "categoria": "granos",
       "unidad_base": "g",
       "precios": {
-        "jumbo": {
-          "presentacion": 500,
-          "precio_regular": 2750,
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 3180,
           "precio_oferta": null,
-          "precio_por_unidad": 5.5,
+          "precio_por_unidad": 3.18,
+          "marca": "FRESCAMPO",
+          "producto": "Lenteja FRESCAMPO granos seleccionados  (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 3000,
+          "precio_regular": 15990,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.33,
           "marca": "DIANA",
-          "producto": "Lenteja Diana x500g"
+          "producto": "Lenteja Diana 3000g"
         }
       }
     },
@@ -373,12 +381,12 @@
           "producto": "Arveja FRESCAMPO verde (1000  gr)"
         },
         "jumbo": {
-          "presentacion": 400,
-          "precio_regular": 14980,
+          "presentacion": 250,
+          "precio_regular": 9780,
           "precio_oferta": null,
-          "precio_por_unidad": 37.45,
-          "marca": "PROPAPAS",
-          "producto": "Arveja Verde Bandeja x400g"
+          "precio_por_unidad": 39.12,
+          "marca": "NG MERCADOS",
+          "producto": "Arveja Verde Bolsa x250g"
         }
       }
     },
@@ -389,18 +397,18 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
+          "presentacion": 130,
           "precio_regular": 1600,
           "precio_oferta": null,
-          "precio_por_unidad": 1.6,
+          "precio_por_unidad": 12.3077,
           "marca": "SM",
           "producto": "Tomate Chonto   1  und"
         },
         "jumbo": {
-          "presentacion": 1000,
+          "presentacion": 500,
           "precio_regular": 2990,
           "precio_oferta": null,
-          "precio_por_unidad": 2.99,
+          "precio_por_unidad": 5.98,
           "marca": "CENCOSUD",
           "producto": "Tomate chonto"
         }
@@ -437,18 +445,18 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
-          "precio_regular": 1720,
+          "presentacion": 21,
+          "precio_regular": 2030,
           "precio_oferta": null,
-          "precio_por_unidad": 1.72,
-          "marca": "SM",
-          "producto": "Cebolla Blanca   1  und"
+          "precio_por_unidad": 96.6667,
+          "marca": "YUPI",
+          "producto": "Pasabocas YUPI anillos de cebolla (21  gr)"
         },
         "jumbo": {
-          "presentacion": 1000,
+          "presentacion": 500,
           "precio_regular": 2990,
           "precio_oferta": null,
-          "precio_por_unidad": 2.99,
+          "precio_por_unidad": 5.98,
           "marca": "CENCOSUD",
           "producto": "Cebolla Cabezona"
         }
@@ -462,17 +470,17 @@
       "precios": {
         "carulla": {
           "presentacion": 1000,
-          "precio_regular": 2140,
+          "precio_regular": 2740,
           "precio_oferta": null,
-          "precio_por_unidad": 2.14,
+          "precio_por_unidad": 2.74,
           "marca": "SM",
-          "producto": "Zanahoria   1  und"
+          "producto": "Zanahoria  1000  gr"
         },
         "jumbo": {
-          "presentacion": 1000,
+          "presentacion": 500,
           "precio_regular": 980,
           "precio_oferta": null,
-          "precio_por_unidad": 0.98,
+          "precio_por_unidad": 1.96,
           "marca": "A GRANEL",
           "producto": "Zanahoria"
         }
@@ -485,20 +493,20 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 250,
-          "precio_regular": 14400,
+          "presentacion": 50,
+          "precio_regular": 1400,
           "precio_oferta": null,
-          "precio_por_unidad": 57.6,
-          "marca": "EL NOGAL",
-          "producto": "AJONJOLI DESHIDRATADO EL NOGAL 250  gr"
+          "precio_por_unidad": 28.0,
+          "marca": "SM",
+          "producto": "Ajo Malla Importado x3   1  und"
         },
         "jumbo": {
-          "presentacion": 200,
-          "precio_regular": 22990,
+          "presentacion": 150,
+          "precio_regular": 1580,
           "precio_oferta": null,
-          "precio_por_unidad": 114.95,
-          "marca": "CUISINART",
-          "producto": "Recipiente para Ajos Fresco Cuisinart"
+          "precio_por_unidad": 10.5333,
+          "marca": "CENCOSUD",
+          "producto": "Ajo importado malla x 3 un"
         }
       }
     },
@@ -580,13 +588,21 @@
       "categoria": "frutas",
       "unidad_base": "g",
       "precios": {
+        "carulla": {
+          "presentacion": 120,
+          "precio_regular": 980,
+          "precio_oferta": null,
+          "precio_por_unidad": 8.1667,
+          "marca": "SM",
+          "producto": "Banano   1  und"
+        },
         "jumbo": {
           "presentacion": 500,
-          "precio_regular": 5180,
+          "precio_regular": 4280,
           "precio_oferta": null,
-          "precio_por_unidad": 10.36,
+          "precio_por_unidad": 8.56,
           "marca": "CENCOSUD",
-          "producto": "Banano criollo x 500gr"
+          "producto": "Banano Urabá x 500 gr"
         }
       }
     },
@@ -597,20 +613,20 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
+          "presentacion": 90,
           "precio_regular": 360,
           "precio_oferta": null,
-          "precio_por_unidad": 0.36,
+          "precio_por_unidad": 4.0,
           "marca": "SM",
           "producto": "Limón Tahití  1  und"
         },
         "jumbo": {
-          "presentacion": 1000,
-          "precio_regular": 2990,
+          "presentacion": 1500,
+          "precio_regular": 8290,
           "precio_oferta": null,
-          "precio_por_unidad": 2.99,
-          "marca": "CENCOSUD",
-          "producto": "Limón Tahití"
+          "precio_por_unidad": 5.5267,
+          "marca": "CUISINE & CO FRESH MP",
+          "producto": "Limón Cuisine & Co Tahití 1500g"
         }
       }
     },
@@ -629,10 +645,10 @@
           "producto": "Papaya Común   1  und"
         },
         "jumbo": {
-          "presentacion": 1500,
+          "presentacion": 2000,
           "precio_regular": 4980,
           "precio_oferta": null,
-          "precio_por_unidad": 3.32,
+          "precio_por_unidad": 2.49,
           "marca": "CENCOSUD",
           "producto": "Papaya melona x 2kgr"
         }
@@ -693,20 +709,20 @@
       "unidad_base": "ml",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
-          "precio_regular": 19800,
-          "precio_oferta": 15840,
-          "precio_por_unidad": 15.84,
+          "presentacion": 1700,
+          "precio_regular": 27800,
+          "precio_oferta": 22240,
+          "precio_por_unidad": 13.0824,
           "marca": "FINESSE",
-          "producto": "Yogurt FINESSE natural botella (1000  gr)"
+          "producto": "Yogurt FINESSE natural botella (1700  gr)"
         },
         "jumbo": {
-          "presentacion": 1000,
-          "precio_regular": 5090,
+          "presentacion": 1750,
+          "precio_regular": 33690,
           "precio_oferta": null,
-          "precio_por_unidad": 5.09,
-          "marca": "BABYGU",
-          "producto": "Yogurt Baby Gü natural x113g"
+          "precio_por_unidad": 19.2514,
+          "marca": "PASCO",
+          "producto": "Yogurt Pasco natural sin dulce x1750g"
         }
       }
     },
@@ -789,12 +805,20 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 1000,
-          "precio_regular": 7200,
+          "presentacion": 912,
+          "precio_regular": 7300,
           "precio_oferta": null,
-          "precio_por_unidad": 7.2,
-          "marca": "EL TREBOL",
-          "producto": "PANELA ATADO EL TREBOL 1000  gr"
+          "precio_por_unidad": 8.0044,
+          "marca": "PANELA TRADICIÓN DEL CAMPO",
+          "producto": "Panela Fraccionada x 8 Und PANELA TRADICIÓN DEL CAMPO 912  gr"
+        },
+        "jumbo": {
+          "presentacion": 2000,
+          "precio_regular": 20490,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.245,
+          "marca": "DELIPANELA",
+          "producto": "Panela Partida Delipanela 2000g"
         }
       }
     },
