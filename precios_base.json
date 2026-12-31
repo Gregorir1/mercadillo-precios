@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-31 02:37",
+  "ultima_actualizacion": "2026-12-31 15:52",
   "moneda": "COP",
   "tiendas": [
     "carulla",
@@ -14,11 +14,11 @@
       "precios": {
         "carulla": {
           "presentacion": 30,
-          "precio_regular": 17900,
+          "precio_regular": 17700,
           "precio_oferta": null,
-          "precio_por_unidad": 596.6667,
-          "marca": "SMN",
-          "producto": "Huevos AA SMN rojo (30  und)"
+          "precio_por_unidad": 590.0,
+          "marca": "SUBASTA",
+          "producto": "Huevos AA SUBASTA blanco (30  und)"
         },
         "jumbo": {
           "presentacion": 30,
@@ -39,8 +39,8 @@
         "carulla": {
           "presentacion": 1000,
           "precio_regular": 15900,
-          "precio_oferta": 12720,
-          "precio_por_unidad": 12.72,
+          "precio_oferta": null,
+          "precio_por_unidad": 15.9,
           "marca": "EL BUCANERO",
           "producto": "Pechuga de pollo EL BUCANERO marinada"
         },
@@ -71,8 +71,8 @@
         "jumbo": {
           "presentacion": 500,
           "precio_regular": 17980,
-          "precio_oferta": 15283,
-          "precio_por_unidad": 30.566,
+          "precio_oferta": 17979,
+          "precio_por_unidad": 35.9585,
           "marca": "CENCOSUD",
           "producto": "Carne Molida de Res"
         }
@@ -109,12 +109,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 500,
-          "precio_regular": 43900,
-          "precio_oferta": 26340,
-          "precio_por_unidad": 52.68,
-          "marca": "PORCHI",
-          "producto": "Jamón PORCHI de pollo con finas hierbas (500  gr)"
+          "presentacion": 225,
+          "precio_regular": 10900,
+          "precio_oferta": null,
+          "precio_por_unidad": 48.4444,
+          "marca": "FRIKO",
+          "producto": "Jamon FRIKO Pollo (225  gr)"
         },
         "jumbo": {
           "presentacion": 400,
@@ -159,8 +159,8 @@
         "carulla": {
           "presentacion": 500,
           "precio_regular": 19300,
-          "precio_oferta": 15440,
-          "precio_por_unidad": 30.88,
+          "precio_oferta": null,
+          "precio_por_unidad": 38.6,
           "marca": "SM",
           "producto": "Filete de tilapia o mojarra  fresco"
         },
@@ -238,9 +238,9 @@
         },
         "jumbo": {
           "presentacion": 5000,
-          "precio_regular": 33380,
+          "precio_regular": 35980,
           "precio_oferta": null,
-          "precio_por_unidad": 6.676,
+          "precio_por_unidad": 7.196,
           "marca": "MAXIMA MP",
           "producto": "Papa pastusa x5000gr"
         }
@@ -398,9 +398,9 @@
       "precios": {
         "carulla": {
           "presentacion": 130,
-          "precio_regular": 1600,
+          "precio_regular": 1820,
           "precio_oferta": null,
-          "precio_por_unidad": 12.3077,
+          "precio_por_unidad": 14.0,
           "marca": "SM",
           "producto": "Tomate Chonto   1  und"
         },
@@ -494,9 +494,9 @@
       "precios": {
         "carulla": {
           "presentacion": 50,
-          "precio_regular": 1400,
+          "precio_regular": 1240,
           "precio_oferta": null,
-          "precio_por_unidad": 28.0,
+          "precio_por_unidad": 24.8,
           "marca": "SM",
           "producto": "Ajo Malla Importado x3   1  und"
         },
@@ -518,9 +518,9 @@
       "precios": {
         "carulla": {
           "presentacion": 450,
-          "precio_regular": 7260,
+          "precio_regular": 9240,
           "precio_oferta": null,
-          "precio_por_unidad": 16.1333,
+          "precio_por_unidad": 20.5333,
           "marca": "SM",
           "producto": "PIMENTON ROJO SELECTO   450  gr"
         },
@@ -542,9 +542,9 @@
       "precios": {
         "carulla": {
           "presentacion": 100,
-          "precio_regular": 3380,
+          "precio_regular": 2400,
           "precio_oferta": null,
-          "precio_por_unidad": 33.8,
+          "precio_por_unidad": 24.0,
           "marca": "SM",
           "producto": "CILANTRO  100  gr"
         },
@@ -566,9 +566,9 @@
       "precios": {
         "carulla": {
           "presentacion": 1,
-          "precio_regular": 3360,
+          "precio_regular": 3780,
           "precio_oferta": null,
-          "precio_por_unidad": 3360.0,
+          "precio_por_unidad": 3780.0,
           "marca": "SM",
           "producto": "Lechuga Batavia  1  und"
         },
@@ -590,9 +590,9 @@
       "precios": {
         "carulla": {
           "presentacion": 120,
-          "precio_regular": 980,
+          "precio_regular": 700,
           "precio_oferta": null,
-          "precio_por_unidad": 8.1667,
+          "precio_por_unidad": 5.8333,
           "marca": "SM",
           "producto": "Banano   1  und"
         },
@@ -613,20 +613,20 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 90,
-          "precio_regular": 360,
+          "presentacion": 500,
+          "precio_regular": 2000,
           "precio_oferta": null,
           "precio_por_unidad": 4.0,
-          "marca": "SM",
-          "producto": "Limón Tahití  1  und"
+          "marca": "FRESCAMPO",
+          "producto": "Agua FRESCAMPO sabor limón  (400  ml)"
         },
         "jumbo": {
-          "presentacion": 1500,
-          "precio_regular": 8290,
+          "presentacion": 2000,
+          "precio_regular": 8980,
           "precio_oferta": null,
-          "precio_por_unidad": 5.5267,
-          "marca": "CUISINE & CO FRESH MP",
-          "producto": "Limón Cuisine & Co Tahití 1500g"
+          "precio_por_unidad": 4.49,
+          "marca": "CENCOSUD",
+          "producto": "Limón Tahití malla x 2000gr"
         }
       }
     },
@@ -638,17 +638,17 @@
       "precios": {
         "carulla": {
           "presentacion": 1500,
-          "precio_regular": 9440,
+          "precio_regular": 11400,
           "precio_oferta": null,
-          "precio_por_unidad": 6.2933,
+          "precio_por_unidad": 7.6,
           "marca": "SM",
           "producto": "Papaya Común   1  und"
         },
         "jumbo": {
           "presentacion": 2000,
-          "precio_regular": 4980,
+          "precio_regular": 4080,
           "precio_oferta": null,
-          "precio_por_unidad": 2.49,
+          "precio_por_unidad": 2.04,
           "marca": "CENCOSUD",
           "producto": "Papaya melona x 2kgr"
         }
@@ -782,9 +782,9 @@
       "precios": {
         "carulla": {
           "presentacion": 1000,
-          "precio_regular": 2990,
+          "precio_regular": 2900,
           "precio_oferta": null,
-          "precio_por_unidad": 2.99,
+          "precio_por_unidad": 2.9,
           "marca": "REFISAL",
           "producto": "Sal REFISAL alta pureza  (1000  gr)"
         },
@@ -805,12 +805,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 912,
-          "precio_regular": 7300,
+          "presentacion": 830,
+          "precio_regular": 6900,
           "precio_oferta": null,
-          "precio_por_unidad": 8.0044,
+          "precio_por_unidad": 8.3133,
           "marca": "PANELA TRADICIÓN DEL CAMPO",
-          "producto": "Panela Fraccionada x 8 Und PANELA TRADICIÓN DEL CAMPO 912  gr"
+          "producto": "Panela Redonda x 2 Und PANELA TRADICIÓN DEL CAMPO 830  gr"
         },
         "jumbo": {
           "presentacion": 2000,
