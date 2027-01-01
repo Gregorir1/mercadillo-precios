@@ -1,9 +1,11 @@
 {
-  "ultima_actualizacion": "2027-01-01 16:12",
+  "ultima_actualizacion": "2027-01-01 12:23",
   "moneda": "COP",
   "tiendas": [
     "carulla",
-    "jumbo"
+    "jumbo",
+    "olimpica",
+    "makro"
   ],
   "ingredientes": [
     {
@@ -27,6 +29,14 @@
           "precio_por_unidad": 623.0,
           "marca": "CUISINE & CO NBE MP",
           "producto": "Huevos AA rojos Cuisine&Co x30und"
+        },
+        "olimpica": {
+          "presentacion": 30,
+          "precio_regular": 18403,
+          "precio_oferta": null,
+          "precio_por_unidad": 613.4333,
+          "marca": "Napoles",
+          "producto": "Huevo Nápoles Rojo AA X30 Unds"
         }
       }
     },
@@ -51,6 +61,78 @@
           "precio_por_unidad": 19.15,
           "marca": "CENCOSUD",
           "producto": "Pechuga de Pollo con Piel x1200g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 11990,
+          "precio_oferta": null,
+          "precio_por_unidad": 11.99,
+          "marca": "Mercapollo",
+          "producto": "Pechuga de Pollo Congelada Kg"
+        }
+      }
+    },
+    {
+      "id": "muslos_pollo",
+      "nombre": "Muslos o perniles de pollo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 9900,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.9,
+          "marca": "SM",
+          "producto": "Pierna Pernil Pollo Blanco Con Rab Conge Marinada"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 14980,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.98,
+          "marca": "POLLO FIESTA",
+          "producto": "Muslos Pernil Pimpollo granel Pollo Blanco"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 11550,
+          "precio_oferta": null,
+          "precio_por_unidad": 11.55,
+          "marca": "Avellano",
+          "producto": "Pernil de Pollo Avellano"
+        }
+      }
+    },
+    {
+      "id": "alas_pollo",
+      "nombre": "Alas de pollo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 12200,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.2,
+          "marca": "SM",
+          "producto": "Corazones Pollo S/I*"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 11980,
+          "precio_oferta": null,
+          "precio_por_unidad": 11.98,
+          "marca": "POLLOCOA",
+          "producto": "Alas Marinadas Bandeja x3 Un Pollo Coa"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 14490,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.49,
+          "marca": "Pimpollo",
+          "producto": "POLLO ALAS S/COSTILL   10 UN BDJA. REF"
         }
       }
     },
@@ -75,78 +157,126 @@
           "precio_por_unidad": 35.9585,
           "marca": "CENCOSUD",
           "producto": "Carne Molida de Res"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 24100,
+          "precio_oferta": null,
+          "precio_por_unidad": 48.2,
+          "marca": "Mercapollo",
+          "producto": "Carne Molida De Res X Kg"
         }
       }
     },
     {
-      "id": "atun_lata",
-      "nombre": "Atún en lata",
+      "id": "lomo_res",
+      "nombre": "Lomo o chatas de res",
       "categoria": "proteinas",
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 110,
-          "precio_regular": 6700,
+          "presentacion": 500,
+          "precio_regular": 77200,
           "precio_oferta": null,
-          "precio_por_unidad": 60.9091,
-          "marca": "OCEAN GOLD",
-          "producto": "Atún OCEAN GOLD lomitos en aceite de girasol (110.5  gr)"
+          "precio_por_unidad": 154.4,
+          "marca": "SM",
+          "producto": "Carne  chata en filete"
         },
         "jumbo": {
-          "presentacion": 480,
-          "precio_regular": 22090,
+          "presentacion": 500,
+          "precio_regular": 19980,
           "precio_oferta": null,
-          "precio_por_unidad": 46.0208,
-          "marca": "ISABEL",
-          "producto": "Atún Isabel Lomitos Aceite Girasol 3Unidades 480g"
+          "precio_por_unidad": 39.96,
+          "marca": "CENCOSUD",
+          "producto": "Carne de res para albóndiga x 500g"
         }
       }
     },
     {
-      "id": "jamon_pollo",
-      "nombre": "Jamón de pollo",
+      "id": "sobrebarriga",
+      "nombre": "Sobrebarriga de res",
       "categoria": "proteinas",
       "unidad_base": "g",
       "precios": {
-        "carulla": {
-          "presentacion": 225,
-          "precio_regular": 10900,
-          "precio_oferta": null,
-          "precio_por_unidad": 48.4444,
-          "marca": "FRIKO",
-          "producto": "Jamon FRIKO Pollo (225  gr)"
-        },
         "jumbo": {
-          "presentacion": 400,
-          "precio_regular": 13190,
+          "presentacion": 2000,
+          "precio_regular": 33440,
           "precio_oferta": null,
-          "precio_por_unidad": 32.975,
-          "marca": "KIMBY",
-          "producto": "Jamón Kimby mixto pollo cerdo x22und x400g pn"
+          "precio_por_unidad": 16.72,
+          "marca": "CENCOSUD",
+          "producto": "Sobrebarriga familiar en bandeja x2kg"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 31100,
+          "precio_oferta": null,
+          "precio_por_unidad": 62.2,
+          "marca": "Mercapollo",
+          "producto": "Sobrebarriga de Res Corriente"
         }
       }
     },
     {
-      "id": "queso_campesino",
-      "nombre": "Queso campesino",
+      "id": "lomo_cerdo",
+      "nombre": "Lomo de cerdo",
       "categoria": "proteinas",
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 450,
-          "precio_regular": 15450,
+          "presentacion": 500,
+          "precio_regular": 23980,
           "precio_oferta": null,
-          "precio_por_unidad": 34.3333,
-          "marca": "LA MARIA",
-          "producto": "Queso LA MARIA campesino   (450  gr)"
+          "precio_por_unidad": 47.96,
+          "marca": "SM",
+          "producto": "Lomo de cerdo o cañón  refrigerado"
         },
         "jumbo": {
-          "presentacion": 1000,
-          "precio_regular": 25990,
+          "presentacion": 2000,
+          "precio_regular": 26580,
           "precio_oferta": null,
-          "precio_por_unidad": 25.99,
-          "marca": "LOS PINOS",
-          "producto": "Queso campesino Los Pinos bloque x1000g"
+          "precio_por_unidad": 13.29,
+          "marca": "CENCOSUD",
+          "producto": "Lomo de cerdo familiar en bandeja x 2kg"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 18500,
+          "precio_oferta": null,
+          "precio_por_unidad": 37.0,
+          "marca": "Sin Marca",
+          "producto": "Lomo de Cerdo Olimpica 500 G"
+        }
+      }
+    },
+    {
+      "id": "chuleta_cerdo",
+      "nombre": "Chuleta de cerdo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 11450,
+          "precio_oferta": 9160,
+          "precio_por_unidad": 18.32,
+          "marca": "FRESCAMPO",
+          "producto": "Chuleta de cerdo FRESCAMPO congelada (500  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 15980,
+          "precio_oferta": 11186,
+          "precio_por_unidad": 22.372,
+          "marca": "CENCOSUD",
+          "producto": "Chuleta de Cerdo Congelada x500 grs"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 15700,
+          "precio_oferta": 10205,
+          "precio_por_unidad": 20.41,
+          "marca": "Sin Marca",
+          "producto": "Chuleta de Cerdo Importada Oferta X Kg"
         }
       }
     },
@@ -171,6 +301,262 @@
           "precio_por_unidad": 43.1855,
           "marca": "ANCLA Y VIENTO S.A.S",
           "producto": "Filete de Tilapia Nacional"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 32990,
+          "precio_oferta": null,
+          "precio_por_unidad": 32.99,
+          "marca": "Medalla De Oro",
+          "producto": "PEZ FILETE TILAPIA MEDALLA DE ORO 1000G"
+        }
+      }
+    },
+    {
+      "id": "salmon_filete",
+      "nombre": "Filete de salmón",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 425,
+          "precio_regular": 59200,
+          "precio_oferta": null,
+          "precio_por_unidad": 139.2941,
+          "marca": "PESCO",
+          "producto": "Filete de salmón PESCO refrigerado (425  gr)"
+        },
+        "jumbo": {
+          "presentacion": 450,
+          "precio_regular": 64800,
+          "precio_oferta": null,
+          "precio_por_unidad": 144.0,
+          "marca": "PESQUERA DEL MAR",
+          "producto": "Filete de salmón x450g"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 34674,
+          "precio_oferta": null,
+          "precio_por_unidad": 86.685,
+          "marca": "Sin Marca",
+          "producto": "Filete de Salmón 400 G"
+        }
+      }
+    },
+    {
+      "id": "trucha_filete",
+      "nombre": "Trucha arcoíris",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 700,
+          "precio_regular": 38100,
+          "precio_oferta": null,
+          "precio_por_unidad": 54.4286,
+          "marca": "FRIGOGHER",
+          "producto": "Trucha mariposa FRIGOGHER congelada (700  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 28000,
+          "precio_oferta": null,
+          "precio_por_unidad": 28.0,
+          "marca": "CENCOSUD",
+          "producto": "Trucha salmonada x1000g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 18113,
+          "precio_oferta": null,
+          "precio_por_unidad": 36.226,
+          "marca": "Homeline",
+          "producto": "PEZ TRUCHA ARCO IRIS"
+        }
+      }
+    },
+    {
+      "id": "robalo_filete",
+      "nombre": "Filete de róbalo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 57900,
+          "precio_oferta": null,
+          "precio_por_unidad": 128.6667,
+          "marca": "FRIGOGHER",
+          "producto": "Filete de róbalo FRIGOGHER congelado (450  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 38900,
+          "precio_oferta": 31120,
+          "precio_por_unidad": 62.24,
+          "marca": "ANCLA Y VIENTO",
+          "producto": "Filete de Robalo Tumaco"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 58900,
+          "precio_oferta": 47120,
+          "precio_por_unidad": 47.12,
+          "marca": "Sin Marca",
+          "producto": "Filete de Róbalo Fresca 1 Kg"
+        }
+      }
+    },
+    {
+      "id": "camaron",
+      "nombre": "Camarón crudo pelado",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 350,
+          "precio_regular": 48000,
+          "precio_oferta": null,
+          "precio_por_unidad": 137.1429,
+          "marca": "PESQUERA JARAMILLO",
+          "producto": "Camarón PESQUERA JARAMILLO tití precocido, pelado y desvenado (350  gr)"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 115900,
+          "precio_oferta": null,
+          "precio_por_unidad": 289.75,
+          "marca": "CENCOSUD",
+          "producto": "Camarón Cencosud Precocido Pelado y Desvenado Descongelado kg"
+        }
+      }
+    },
+    {
+      "id": "atun_lata",
+      "nombre": "Atún en lata",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 110,
+          "precio_regular": 6700,
+          "precio_oferta": null,
+          "precio_por_unidad": 60.9091,
+          "marca": "OCEAN GOLD",
+          "producto": "Atún OCEAN GOLD lomitos en aceite de girasol (110.5  gr)"
+        },
+        "jumbo": {
+          "presentacion": 480,
+          "precio_regular": 22090,
+          "precio_oferta": null,
+          "precio_por_unidad": 46.0208,
+          "marca": "ISABEL",
+          "producto": "Atún Isabel Lomitos Aceite Girasol 3Unidades 480g"
+        },
+        "olimpica": {
+          "presentacion": 160,
+          "precio_regular": 7090,
+          "precio_oferta": 4963,
+          "precio_por_unidad": 31.0188,
+          "marca": "Bary",
+          "producto": "ATUN BARY LOMO ACEITE GIRASOL 160g"
+        }
+      }
+    },
+    {
+      "id": "sardinas_lata",
+      "nombre": "Sardinas en lata",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 380,
+          "precio_regular": 14000,
+          "precio_oferta": null,
+          "precio_por_unidad": 36.8421,
+          "marca": "FRUCO",
+          "producto": "Salsa FRUCO Tomate (380  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 13390,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.39,
+          "marca": "FRUGAL",
+          "producto": "Salsa de Tomate 1Kg Frugal"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 8980,
+          "precio_oferta": null,
+          "precio_por_unidad": 8.98,
+          "marca": "Olimpica",
+          "producto": "Salsa Olimpica de Tomate 1000 G"
+        }
+      }
+    },
+    {
+      "id": "jamon_pollo",
+      "nombre": "Jamón de pollo",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 225,
+          "precio_regular": 10900,
+          "precio_oferta": null,
+          "precio_por_unidad": 48.4444,
+          "marca": "FRIKO",
+          "producto": "Jamon FRIKO Pollo (225  gr)"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 13190,
+          "precio_oferta": null,
+          "precio_por_unidad": 32.975,
+          "marca": "KIMBY",
+          "producto": "Jamón Kimby mixto pollo cerdo x22und x400g pn"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 10400,
+          "precio_oferta": null,
+          "precio_por_unidad": 26.0,
+          "marca": "PORCICAMPO",
+          "producto": "Mortadela Jamonada Porcicampo 400 G X18 Unds"
+        }
+      }
+    },
+    {
+      "id": "queso_campesino",
+      "nombre": "Queso campesino",
+      "categoria": "proteinas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 450,
+          "precio_regular": 15450,
+          "precio_oferta": null,
+          "precio_por_unidad": 34.3333,
+          "marca": "LA MARIA",
+          "producto": "Queso LA MARIA campesino   (450  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 25990,
+          "precio_oferta": null,
+          "precio_por_unidad": 25.99,
+          "marca": "LOS PINOS",
+          "producto": "Queso campesino Los Pinos bloque x1000g"
+        },
+        "olimpica": {
+          "presentacion": 450,
+          "precio_regular": 13500,
+          "precio_oferta": null,
+          "precio_por_unidad": 30.0,
+          "marca": "Sin Marca",
+          "producto": "Queso Campesino 450 G"
         }
       }
     },
@@ -195,6 +581,46 @@
           "precio_por_unidad": 3.198,
           "marca": "MAXIMA",
           "producto": "Arroz Máxima Blanco x5000grs"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 1700,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.4,
+          "marca": "Olimpica",
+          "producto": "ARROZ  O 500 GRS"
+        }
+      }
+    },
+    {
+      "id": "arroz_integral",
+      "nombre": "Arroz integral",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 4800,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.8,
+          "marca": "BLANQUITA",
+          "producto": "Arroz BLANQUITA integral (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 6290,
+          "precio_oferta": 5032,
+          "precio_por_unidad": 5.032,
+          "marca": "FLORHUILA",
+          "producto": "Arroz Florhuila integral x1kg"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 4550,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.55,
+          "marca": "Blanquita",
+          "producto": "Arroz Blanquita Integral 1 Kg"
         }
       }
     },
@@ -219,6 +645,38 @@
           "precio_por_unidad": 5.29,
           "marca": "PUGLIESE",
           "producto": "Pasta spaghetti Pugliese x1000g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 3990,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.98,
+          "marca": "Sin Marca",
+          "producto": "PASTA SPAGHETTI FERRARA 500G"
+        }
+      }
+    },
+    {
+      "id": "pasta_corta",
+      "nombre": "Pasta corta (tornillos/penne)",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 6420,
+          "precio_oferta": 4494,
+          "precio_por_unidad": 4.494,
+          "marca": "LA MUNECA",
+          "producto": "Pastas LA MUNECA spaghetti (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 250,
+          "precio_regular": 2250,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.0,
+          "marca": "DORIA",
+          "producto": "Pasta Clásica Tornillos Doria x 250 g."
         }
       }
     },
@@ -243,6 +701,78 @@
           "precio_por_unidad": 7.076,
           "marca": "MAXIMA MP",
           "producto": "Papa pastusa x 2500gr"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 3400,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.4,
+          "marca": "Sin Marca",
+          "producto": "Papa Pastusa sin Lavar sin Seleccionar"
+        }
+      }
+    },
+    {
+      "id": "papa_criolla",
+      "nombre": "Papa criolla",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 9820,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.82,
+          "marca": "CARULLA",
+          "producto": "Papa Criolla para Freir CARULLA 1000 gr"
+        },
+        "jumbo": {
+          "presentacion": 1500,
+          "precio_regular": 18380,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.2533,
+          "marca": "CENCOSUD",
+          "producto": "Papa Criolla x 1500gr"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 4500,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.5,
+          "marca": "Sin Marca",
+          "producto": "Papa Criolla Richie 1 Kg"
+        }
+      }
+    },
+    {
+      "id": "yuca",
+      "nombre": "Yuca fresca",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 3500,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.0,
+          "marca": "SM",
+          "producto": "Yuca  1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 8200,
+          "precio_oferta": null,
+          "precio_por_unidad": 8.2,
+          "marca": "CENCOSUD",
+          "producto": "Pan de yuca x 4 unds"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 2900,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.9,
+          "marca": "Sin Marca",
+          "producto": "Yuca Económica X Kg"
         }
       }
     },
@@ -267,6 +797,46 @@
           "precio_por_unidad": 19.56,
           "marca": "CENCOSUD",
           "producto": "Plátano Maduro x 500gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 5400,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.8,
+          "marca": "Sin Marca",
+          "producto": "Plátano Maduro Económico X Kg"
+        }
+      }
+    },
+    {
+      "id": "platano_verde",
+      "nombre": "Plátano verde",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 300,
+          "precio_regular": 3240,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.8,
+          "marca": "SM",
+          "producto": "Plátano Verde Selecto   1  und"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.98,
+          "marca": "CENCOSUD",
+          "producto": "Plátano verde a $3.000"
+        },
+        "olimpica": {
+          "presentacion": 1500,
+          "precio_regular": 6680,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.4533,
+          "marca": "Sin Marca",
+          "producto": "Plátano Verde 1,5 Kg"
         }
       }
     },
@@ -291,6 +861,46 @@
           "precio_por_unidad": 878.0,
           "marca": "DOÑA LUCHA",
           "producto": "Arepas Doña Lucha Maíz Integral x5un. x450g"
+        },
+        "olimpica": {
+          "presentacion": 10,
+          "precio_regular": 7400,
+          "precio_oferta": null,
+          "precio_por_unidad": 740.0,
+          "marca": "Sary",
+          "producto": "Arepa Sary Maíz Med 700 G X10 Unds"
+        }
+      }
+    },
+    {
+      "id": "harina_maiz",
+      "nombre": "Harina de maíz blanco",
+      "categoria": "carbohidratos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 3350,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.35,
+          "marca": "PAN",
+          "producto": "Harina PAN maíz blanco (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 1450,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.9,
+          "marca": "LA NIEVE",
+          "producto": "Harina precocida blanca x500g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 2540,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.54,
+          "marca": "Medalla De Oro",
+          "producto": "Harina Medalla de Oro de Maíz Precocida Blanca 1 Kg"
         }
       }
     },
@@ -315,12 +925,20 @@
           "precio_por_unidad": 10.2368,
           "marca": "MAXIMA MP",
           "producto": "Pan Máxima tajado blanco x380g"
+        },
+        "olimpica": {
+          "presentacion": 450,
+          "precio_regular": 3500,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.7778,
+          "marca": "Olimpica",
+          "producto": "Pan Olimpica Tajado Blanco Tradicional 450 G"
         }
       }
     },
     {
       "id": "frijol_cargamanto",
-      "nombre": "Fríjoles",
+      "nombre": "Fríjoles cargamanto",
       "categoria": "granos",
       "unidad_base": "g",
       "precios": {
@@ -339,6 +957,46 @@
           "precio_por_unidad": 12.99,
           "marca": "CUISINE & CO NBE MP",
           "producto": "Frijol Cuisine&Co cargamanto rojo x1000g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 12250,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.25,
+          "marca": "Olimpica",
+          "producto": "Frijol Olimpica Cargamanto Rojo 1 Kg"
+        }
+      }
+    },
+    {
+      "id": "frijol_caraota",
+      "nombre": "Fríjol negro / caraota",
+      "categoria": "granos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 300,
+          "precio_regular": 8400,
+          "precio_oferta": 7140,
+          "precio_por_unidad": 23.8,
+          "marca": "AZTECA",
+          "producto": "Frijoles AZTECA negros (300  gr)"
+        },
+        "jumbo": {
+          "presentacion": 425,
+          "precio_regular": 9590,
+          "precio_oferta": null,
+          "precio_por_unidad": 22.5647,
+          "marca": "ORTEGA",
+          "producto": "Frijoles Ortega Negros 425g"
+        },
+        "olimpica": {
+          "presentacion": 560,
+          "precio_regular": 11990,
+          "precio_oferta": null,
+          "precio_por_unidad": 21.4107,
+          "marca": "La Sierra",
+          "producto": "FRIJOL LA SIERRA ENTEROS NEGROS 560g"
         }
       }
     },
@@ -363,6 +1021,46 @@
           "precio_por_unidad": 5.33,
           "marca": "DIANA",
           "producto": "Lenteja Diana 3000g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 3800,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.8,
+          "marca": "Olimpica",
+          "producto": "Lenteja Olimpica 1 Kg"
+        }
+      }
+    },
+    {
+      "id": "garbanzos",
+      "nombre": "Garbanzos",
+      "categoria": "granos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 7500,
+          "precio_oferta": 5900,
+          "precio_por_unidad": 5.9,
+          "marca": "FRESCAMPO",
+          "producto": "Garbanzo FRESCAMPO granos seleccionados  (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 3150,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.3,
+          "marca": "CUISINE & CO NBE MP",
+          "producto": "Garbanzo Cuisine&Co x500g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 5850,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.85,
+          "marca": "Olimpica",
+          "producto": "Garbanzo Olimpica 1 Kg"
         }
       }
     },
@@ -387,6 +1085,14 @@
           "precio_por_unidad": 39.12,
           "marca": "NG MERCADOS",
           "producto": "Arveja Verde Bolsa x250g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 3850,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.85,
+          "marca": "Olimpica",
+          "producto": "Arveja Olimpica Verde 1 Kg"
         }
       }
     },
@@ -411,6 +1117,14 @@
           "precio_por_unidad": 5.98,
           "marca": "CENCOSUD",
           "producto": "Tomate chonto"
+        },
+        "olimpica": {
+          "presentacion": 1500,
+          "precio_regular": 8200,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.4667,
+          "marca": "Sin Marca",
+          "producto": "Tomate Chonto 2X3 Lb Oferta"
         }
       }
     },
@@ -435,6 +1149,14 @@
           "precio_por_unidad": 10.56,
           "marca": "CENCOSUD",
           "producto": "Cebolla Larga Malla x 500gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 6990,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.98,
+          "marca": "La Giralda",
+          "producto": "Cebolla La Giralda Larga al Vacío 500 G"
         }
       }
     },
@@ -459,6 +1181,46 @@
           "precio_por_unidad": 5.98,
           "marca": "CENCOSUD",
           "producto": "Cebolla Cabezona"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 2900,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.9,
+          "marca": "Sin Marca",
+          "producto": "Cebolla Cabezona Blanca 1 Kg Oferta Gratis"
+        }
+      }
+    },
+    {
+      "id": "cebolla_roja",
+      "nombre": "Cebolla cabezona roja",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 150,
+          "precio_regular": 1220,
+          "precio_oferta": null,
+          "precio_por_unidad": 8.1333,
+          "marca": "SM",
+          "producto": "Cebolla Roja   1  und"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 7280,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.28,
+          "marca": "CENCOSUD",
+          "producto": "Paquete Cebolla Cabezona Roja x 1000gr"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 7200,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.2,
+          "marca": "La Giralda",
+          "producto": "CEBOLLA RJA HACIENDA LA GIRALDA 1 KG"
         }
       }
     },
@@ -483,6 +1245,14 @@
           "precio_por_unidad": 1.96,
           "marca": "A GRANEL",
           "producto": "Zanahoria"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 5550,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.55,
+          "marca": "Sin Marca",
+          "producto": "Zanahoria 3X2 Lb Oferta"
         }
       }
     },
@@ -507,6 +1277,14 @@
           "precio_por_unidad": 10.5333,
           "marca": "CENCOSUD",
           "producto": "Ajo importado malla x 3 un"
+        },
+        "olimpica": {
+          "presentacion": 90,
+          "precio_regular": 1600,
+          "precio_oferta": null,
+          "precio_por_unidad": 17.7778,
+          "marca": "Sin Marca",
+          "producto": "Ajo Importado Malla 90 G X3 Unds"
         }
       }
     },
@@ -531,6 +1309,14 @@
           "precio_por_unidad": 20.56,
           "marca": "CENCOSUD",
           "producto": "Pimentones rojos y verdes x500g"
+        },
+        "olimpica": {
+          "presentacion": 450,
+          "precio_regular": 2850,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.3333,
+          "marca": "Olimpica",
+          "producto": "Pimentón Olimpica Rojo 450 G Oferta"
         }
       }
     },
@@ -555,6 +1341,14 @@
           "precio_por_unidad": 16.5,
           "marca": "CENCOSUD",
           "producto": "Cilantro x 100gr"
+        },
+        "olimpica": {
+          "presentacion": 200,
+          "precio_regular": 7790,
+          "precio_oferta": null,
+          "precio_por_unidad": 38.95,
+          "marca": "San Jorge",
+          "producto": "Vinagreta San Jorge Cilantro 200 G"
         }
       }
     },
@@ -579,6 +1373,302 @@
           "precio_por_unidad": 13.96,
           "marca": "CENCOSUD",
           "producto": "Lechuga Batavia x 500 gr"
+        },
+        "olimpica": {
+          "presentacion": 1,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 2990.0,
+          "marca": "Sin Marca",
+          "producto": "Lechuga Batavia 500 G"
+        }
+      }
+    },
+    {
+      "id": "espinaca",
+      "nombre": "Espinaca fresca",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 150,
+          "precio_regular": 2600,
+          "precio_oferta": null,
+          "precio_por_unidad": 17.3333,
+          "marca": "SM",
+          "producto": "Espinaca Baby  150  gr"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 10180,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.18,
+          "marca": "A GRANEL",
+          "producto": "Espinaca x 1000gr"
+        },
+        "olimpica": {
+          "presentacion": 240,
+          "precio_regular": 8480,
+          "precio_oferta": null,
+          "precio_por_unidad": 35.3333,
+          "marca": "La Giralda",
+          "producto": "Buñuelo Olimpica Mini 240 G"
+        }
+      }
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Brócoli",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 10900,
+          "precio_oferta": null,
+          "precio_por_unidad": 21.8,
+          "marca": "SM",
+          "producto": "Coliflor Vinipelada"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 8380,
+          "precio_oferta": null,
+          "precio_por_unidad": 16.76,
+          "marca": "CENCOSUD",
+          "producto": "Brócoli Cencosud kg"
+        },
+        "olimpica": {
+          "presentacion": 300,
+          "precio_regular": 7980,
+          "precio_oferta": null,
+          "precio_por_unidad": 26.6,
+          "marca": "La Giralda",
+          "producto": "Mix Hacienda La Giralda Brócoli / Coliflor 300 G"
+        }
+      }
+    },
+    {
+      "id": "coliflor",
+      "nombre": "Coliflor",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 10900,
+          "precio_oferta": null,
+          "precio_por_unidad": 21.8,
+          "marca": "SM",
+          "producto": "Coliflor Vinipelada"
+        },
+        "jumbo": {
+          "presentacion": 550,
+          "precio_regular": 9580,
+          "precio_oferta": null,
+          "precio_por_unidad": 17.4182,
+          "marca": "CUISINE & CO",
+          "producto": "Coliflor Cuisine &Co x550g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 10800,
+          "precio_oferta": null,
+          "precio_por_unidad": 21.6,
+          "marca": "Sin Marca",
+          "producto": "Coliflor"
+        }
+      }
+    },
+    {
+      "id": "pepino",
+      "nombre": "Pepino cohombro",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 250,
+          "precio_regular": 3340,
+          "precio_oferta": null,
+          "precio_por_unidad": 13.36,
+          "marca": "SM",
+          "producto": "Pepino Cohombro   1  und"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 2990,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.98,
+          "marca": "CENCOSUD",
+          "producto": "Pepino cohombro"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 5050,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.05,
+          "marca": "Sin Marca",
+          "producto": "Pepino Cohombro 1 Kg"
+        }
+      }
+    },
+    {
+      "id": "calabacin",
+      "nombre": "Calabacín / zucchini",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 250,
+          "precio_regular": 4000,
+          "precio_oferta": null,
+          "precio_por_unidad": 16.0,
+          "marca": "SM",
+          "producto": "Pepino Zucchini   1  und"
+        },
+        "jumbo": {
+          "presentacion": 35,
+          "precio_regular": 9690,
+          "precio_oferta": null,
+          "precio_por_unidad": 276.8571,
+          "marca": "GERBER",
+          "producto": "Snack para Bebés Gerber Nutripuffs Zucchini 35g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 5900,
+          "precio_oferta": null,
+          "precio_por_unidad": 11.8,
+          "marca": "La Giralda",
+          "producto": "Zuchini La Giralda Amarillo 500 G"
+        }
+      }
+    },
+    {
+      "id": "habichuela",
+      "nombre": "Habichuela",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 250,
+          "precio_regular": 7500,
+          "precio_oferta": null,
+          "precio_por_unidad": 30.0,
+          "marca": "SM",
+          "producto": "HABICHUELINA  250  gr"
+        },
+        "jumbo": {
+          "presentacion": 700,
+          "precio_regular": 3780,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.4,
+          "marca": "CENCOSUD",
+          "producto": "Habichuela x700gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 3200,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.4,
+          "marca": "Sin Marca",
+          "producto": "Habichuela Larga Macito"
+        }
+      }
+    },
+    {
+      "id": "ahuyama",
+      "nombre": "Ahuyama / zapallo",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 5080,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.16,
+          "marca": "SM",
+          "producto": "Ahuyama"
+        },
+        "jumbo": {
+          "presentacion": 4000,
+          "precio_regular": 7180,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.795,
+          "marca": "A GRANEL",
+          "producto": "Ahuyama x4Kg"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 4700,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.4,
+          "marca": "Sin Marca",
+          "producto": "Ahuyama Zapallo Común"
+        }
+      }
+    },
+    {
+      "id": "champinones",
+      "nombre": "Champiñones tajados",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 180,
+          "precio_regular": 8200,
+          "precio_oferta": null,
+          "precio_por_unidad": 45.5556,
+          "marca": "KARI",
+          "producto": "Champiñones KARI stems pieces (180  gr)"
+        },
+        "jumbo": {
+          "presentacion": 230,
+          "precio_regular": 9790,
+          "precio_oferta": null,
+          "precio_por_unidad": 42.5652,
+          "marca": "ZENU",
+          "producto": "Champiñones Zenu Tajados x 230g"
+        },
+        "olimpica": {
+          "presentacion": 250,
+          "precio_regular": 13200,
+          "precio_oferta": null,
+          "precio_por_unidad": 52.8,
+          "marca": "La Giralda",
+          "producto": "Champiñón Hacienda La Giralda Tajado 250 G"
+        }
+      }
+    },
+    {
+      "id": "aguacate_hass",
+      "nombre": "Aguacate Hass",
+      "categoria": "verduras",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 180,
+          "precio_regular": 2040,
+          "precio_oferta": 1224,
+          "precio_por_unidad": 6.8,
+          "marca": "SM",
+          "producto": "Aguacate Hass   1  und"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 1780,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.56,
+          "marca": "CENCOSUD",
+          "producto": "Aguacate hass unidad"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 5390,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.78,
+          "marca": "Sin Marca",
+          "producto": "Aguacate Hass Und"
         }
       }
     },
@@ -603,6 +1693,14 @@
           "precio_por_unidad": 8.56,
           "marca": "CENCOSUD",
           "producto": "Banano Urabá x 500 gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 500,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.0,
+          "marca": "Sin Marca",
+          "producto": "BANANO UND"
         }
       }
     },
@@ -627,6 +1725,14 @@
           "precio_por_unidad": 4.49,
           "marca": "CENCOSUD",
           "producto": "Limón Tahití malla x 2000gr"
+        },
+        "olimpica": {
+          "presentacion": 1500,
+          "precio_regular": 8370,
+          "precio_oferta": null,
+          "precio_por_unidad": 5.58,
+          "marca": "La Giralda",
+          "producto": "Limon La Giralda Tahití 1,5 Kg"
         }
       }
     },
@@ -651,6 +1757,262 @@
           "precio_por_unidad": 2.04,
           "marca": "CENCOSUD",
           "producto": "Papaya melona x 2kgr"
+        },
+        "olimpica": {
+          "presentacion": 1500,
+          "precio_regular": 2800,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.8667,
+          "marca": "Sin Marca",
+          "producto": "Papaya Común Zapote sin Seleccionar"
+        }
+      }
+    },
+    {
+      "id": "mango_tommy",
+      "nombre": "Mango Tommy",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 3800,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.8,
+          "marca": "DEL VALLE",
+          "producto": "Refresco DEL VALLE mango (500  ml)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 4580,
+          "precio_oferta": null,
+          "precio_por_unidad": 9.16,
+          "marca": "A GRANEL",
+          "producto": "Mango Tommy x 500 gr"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 4900,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.9,
+          "marca": "Sin Marca",
+          "producto": "Mango Tommy x unidad"
+        }
+      }
+    },
+    {
+      "id": "pina",
+      "nombre": "Piña oro miel",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 9000,
+          "precio_regular": 12100,
+          "precio_oferta": null,
+          "precio_por_unidad": 1.3444,
+          "marca": "ADVITABS",
+          "producto": "Alcohol diclorobencilico ADVITABS Miel Limon (6  und)"
+        },
+        "jumbo": {
+          "presentacion": 1500,
+          "precio_regular": 22590,
+          "precio_oferta": null,
+          "precio_por_unidad": 15.06,
+          "marca": "HAZ DE OROS",
+          "producto": "Syrup Haz de Oros x 340ml"
+        },
+        "olimpica": {
+          "presentacion": 1500,
+          "precio_regular": 3200,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.1333,
+          "marca": "Ekii",
+          "producto": "Agua Ekii Bubbles Toronja Piña 207 Ml"
+        }
+      }
+    },
+    {
+      "id": "fresas",
+      "nombre": "Fresas",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 11000,
+          "precio_oferta": null,
+          "precio_por_unidad": 22.0,
+          "marca": "VIEJO DE CALDAS",
+          "producto": "Coctel Daiquiri FresaLimón  VIEJO DE CALDAS Coctel Daiquiri FresaLimón  (296  ml)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 7980,
+          "precio_oferta": null,
+          "precio_por_unidad": 15.96,
+          "marca": "CENCOSUD",
+          "producto": "Fruta de Fresa Mondada"
+        },
+        "olimpica": {
+          "presentacion": 150,
+          "precio_regular": 1550,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.3333,
+          "marca": "Yagur",
+          "producto": "Yagur Colanta Fresa 150 G"
+        }
+      }
+    },
+    {
+      "id": "manzana_roja",
+      "nombre": "Manzana roja",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 4200,
+          "precio_oferta": 3360,
+          "precio_por_unidad": 3.36,
+          "marca": "POSTOBON ACQUA",
+          "producto": "Bebida gasificada POSTOBON ACQUA manzana botella (1500  ml)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 15490,
+          "precio_oferta": null,
+          "precio_por_unidad": 15.49,
+          "marca": "CUISINE&CO",
+          "producto": "Manzana cuisine&co roja bandeja x6und"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 14980,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.98,
+          "marca": "SIN MARCA 2",
+          "producto": "MANZANA NACIONAL ROJA"
+        }
+      }
+    },
+    {
+      "id": "naranja",
+      "nombre": "Naranja valencia",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 7020,
+          "precio_oferta": 7020,
+          "precio_por_unidad": 7.0198,
+          "marca": "SM",
+          "producto": "Naranja Pomelo"
+        },
+        "jumbo": {
+          "presentacion": 6000,
+          "precio_regular": 20180,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.3633,
+          "marca": "FRUDELCA",
+          "producto": "Naranja Valencia x6kg"
+        },
+        "olimpica": {
+          "presentacion": 10000,
+          "precio_regular": 9990,
+          "precio_oferta": null,
+          "precio_por_unidad": 0.999,
+          "marca": "Sin Marca",
+          "producto": "Naranja Valencia 10 Kg"
+        }
+      }
+    },
+    {
+      "id": "maracuya",
+      "nombre": "Maracuyá",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 10500,
+          "precio_oferta": null,
+          "precio_por_unidad": 21.0,
+          "marca": "ELECTROLIT",
+          "producto": "Suero ELECTROLIT rehidratante maracuyá (625  ml)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 3990,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.98,
+          "marca": "CENCOSUD",
+          "producto": "Maracuyá malla x500g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 1600,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.2,
+          "marca": "Pool",
+          "producto": "AGUA SABORIZ POOL MARACUYA 600ML"
+        }
+      }
+    },
+    {
+      "id": "lulo",
+      "nombre": "Lulo",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 3200,
+          "precio_oferta": 2560,
+          "precio_por_unidad": 5.12,
+          "marca": "HIT",
+          "producto": "Refresco HIT lulo botella  (500  ml)"
+        },
+        "jumbo": {
+          "presentacion": 1500,
+          "precio_regular": 15380,
+          "precio_oferta": null,
+          "precio_por_unidad": 10.2533,
+          "marca": "CENCOSUD",
+          "producto": "Lulo Bandeja x1500gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 3200,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.4,
+          "marca": "Hit",
+          "producto": "Refresco Hit Lulo Pet x 500 ml"
+        }
+      }
+    },
+    {
+      "id": "mora",
+      "nombre": "Mora de castilla",
+      "categoria": "frutas",
+      "unidad_base": "g",
+      "precios": {
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 8580,
+          "precio_oferta": null,
+          "precio_por_unidad": 17.16,
+          "marca": "FRUTINAL",
+          "producto": "Mora congelada x500gr"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 7300,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.6,
+          "marca": "Marlboro",
+          "producto": "Cigarrillo Marlboro Morado X10 Unds"
         }
       }
     },
@@ -675,6 +2037,174 @@
           "precio_por_unidad": 3.5444,
           "marca": "MAXIMA MP",
           "producto": "Leche Entera Máxima Bolsa x900ml"
+        },
+        "olimpica": {
+          "presentacion": 800,
+          "precio_regular": 2950,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.6875,
+          "marca": "Olimpica",
+          "producto": "Leche Olimpica Entera 800 Ml"
+        }
+      }
+    },
+    {
+      "id": "leche_deslactosada",
+      "nombre": "Leche deslactosada",
+      "categoria": "lacteos",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 900,
+          "precio_regular": 3250,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.6111,
+          "marca": "FRESCAMPO",
+          "producto": "Leche deslactosada FRESCAMPO semidescremada UHT bolsa (900  ml)"
+        },
+        "jumbo": {
+          "presentacion": 900,
+          "precio_regular": 3290,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.6556,
+          "marca": "MAXIMA MP",
+          "producto": "Leche deslactosada Máxima bolsa x900ml"
+        },
+        "olimpica": {
+          "presentacion": 800,
+          "precio_regular": 3050,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.8125,
+          "marca": "Olimpica",
+          "producto": "Leche Olimpica Uht Deslactosada 800 Ml"
+        }
+      }
+    },
+    {
+      "id": "queso_doble_crema",
+      "nombre": "Queso doble crema tajado",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 400,
+          "precio_regular": 16900,
+          "precio_oferta": null,
+          "precio_por_unidad": 42.25,
+          "marca": "LA CALIDAD",
+          "producto": "Queso LA CALIDAD doble crema tajado   (400  gr)"
+        },
+        "jumbo": {
+          "presentacion": 500,
+          "precio_regular": 13690,
+          "precio_oferta": null,
+          "precio_por_unidad": 27.38,
+          "marca": "LOS PINOS",
+          "producto": "Queso doble crema Los Pinos tajado x500g"
+        },
+        "olimpica": {
+          "presentacion": 240,
+          "precio_regular": 6690,
+          "precio_oferta": null,
+          "precio_por_unidad": 27.875,
+          "marca": "La Mejor Congel",
+          "producto": "Queso La Mejor Doble Crema Tajado 240 G"
+        }
+      }
+    },
+    {
+      "id": "queso_mozzarella",
+      "nombre": "Queso mozzarella",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 600,
+          "precio_regular": 15900,
+          "precio_oferta": 11130,
+          "precio_por_unidad": 18.55,
+          "marca": "CENTURION",
+          "producto": "Queso Mozzarella CENTURION Bloque (600  gr)"
+        },
+        "jumbo": {
+          "presentacion": 250,
+          "precio_regular": 11990,
+          "precio_oferta": null,
+          "precio_por_unidad": 47.96,
+          "marca": "COLANTA",
+          "producto": "Queso mozzarella Colanta tajado x250g"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 14500,
+          "precio_oferta": null,
+          "precio_por_unidad": 36.25,
+          "marca": "Delikamy",
+          "producto": "QUESO MOZZARELLA DELIKAMY TAJADO X 400G"
+        }
+      }
+    },
+    {
+      "id": "crema_leche",
+      "nombre": "Crema de leche",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 800,
+          "precio_regular": 25900,
+          "precio_oferta": 20720,
+          "precio_por_unidad": 25.9,
+          "marca": "ALPINA",
+          "producto": "Crema de leche ALPINA cremosa (800  gr)"
+        },
+        "jumbo": {
+          "presentacion": 400,
+          "precio_regular": 11000,
+          "precio_oferta": null,
+          "precio_por_unidad": 27.5,
+          "marca": "ALQUERIA",
+          "producto": "Crema de Leche Alqueria 400g"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 10950,
+          "precio_oferta": null,
+          "precio_por_unidad": 27.375,
+          "marca": "Alqueria",
+          "producto": "CREMA DE LECHE PREP CALIENTES 400G"
+        }
+      }
+    },
+    {
+      "id": "suero_costeno",
+      "nombre": "Suero costeño",
+      "categoria": "lacteos",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 200,
+          "precio_regular": 4150,
+          "precio_oferta": null,
+          "precio_por_unidad": 20.75,
+          "marca": "FRESCAMPO",
+          "producto": "Suero FRESCAMPO tipo costeño (200  gr)"
+        },
+        "jumbo": {
+          "presentacion": 200,
+          "precio_regular": 4490,
+          "precio_oferta": null,
+          "precio_por_unidad": 22.45,
+          "marca": "CODELAC",
+          "producto": "Suero Costeño Codelac Doypack x200gr"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 7500,
+          "precio_oferta": 5625,
+          "precio_por_unidad": 14.0625,
+          "marca": "Los Campanos",
+          "producto": "SUERO COSTEÑO LOS CAMPANOS 400g"
         }
       }
     },
@@ -699,6 +2229,14 @@
           "precio_por_unidad": 13.35,
           "marca": "QUAKER",
           "producto": "Avena Quaker hojuelas x400g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 7990,
+          "precio_oferta": null,
+          "precio_por_unidad": 7.99,
+          "marca": "Toning",
+          "producto": "AVENA HOJUELAS TONING 1000G GTS 100G"
         }
       }
     },
@@ -723,12 +2261,20 @@
           "precio_por_unidad": 19.2514,
           "marca": "PASCO",
           "producto": "Yogurt Pasco natural sin dulce x1750g"
+        },
+        "olimpica": {
+          "presentacion": 2000,
+          "precio_regular": 23200,
+          "precio_oferta": null,
+          "precio_por_unidad": 11.6,
+          "marca": "Monteloro",
+          "producto": "Yogurt Monteloro Natural 2000 G"
         }
       }
     },
     {
       "id": "mantequilla",
-      "nombre": "Mantequilla",
+      "nombre": "Mantequilla con sal",
       "categoria": "lacteos",
       "unidad_base": "g",
       "precios": {
@@ -747,6 +2293,14 @@
           "precio_por_unidad": 69.9792,
           "marca": "SAN MARTIN",
           "producto": "Mantequilla San Martin artesanal con sal rosada del Himalaya x480g"
+        },
+        "olimpica": {
+          "presentacion": 80,
+          "precio_regular": 2650,
+          "precio_oferta": null,
+          "precio_por_unidad": 33.125,
+          "marca": "Olimpica",
+          "producto": "PAN MANTEQUILLA CON QUESO 80G"
         }
       }
     },
@@ -771,6 +2325,46 @@
           "precio_por_unidad": 6.4967,
           "marca": "CUISINE & CO NBE MP",
           "producto": "Aceite Cuisine&Co Mezcla Vegetal x3000Ml"
+        },
+        "olimpica": {
+          "presentacion": 3000,
+          "precio_regular": 20490,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.83,
+          "marca": "Medalla De Oro",
+          "producto": "Aceite Medalla de Oro Mezcla Vegetal 3 Lt"
+        }
+      }
+    },
+    {
+      "id": "aceite_oliva",
+      "nombre": "Aceite de oliva",
+      "categoria": "despensa",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 900,
+          "precio_regular": 40800,
+          "precio_oferta": 28560,
+          "precio_por_unidad": 31.7333,
+          "marca": "OLIVETTO",
+          "producto": "Aceite de oliva OLIVETTO vegetal (900  ml)"
+        },
+        "jumbo": {
+          "presentacion": 1000,
+          "precio_regular": 42290,
+          "precio_oferta": 29603,
+          "precio_por_unidad": 29.603,
+          "marca": "YBARRA",
+          "producto": "Aceite Ybarra oliva x1L"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 12050,
+          "precio_oferta": null,
+          "precio_por_unidad": 30.125,
+          "marca": "Babaria",
+          "producto": "Crema Corporal Babaria Aceite de Oliva 400 ML"
         }
       }
     },
@@ -795,6 +2389,46 @@
           "precio_por_unidad": 2.95,
           "marca": "REFISAL",
           "producto": "Sal Refisal bolsa x1000g"
+        },
+        "olimpica": {
+          "presentacion": 3000,
+          "precio_regular": 8600,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.8667,
+          "marca": "Refisal",
+          "producto": "Sal Refisal 3 Kg"
+        }
+      }
+    },
+    {
+      "id": "azucar",
+      "nombre": "Azúcar blanca o morena",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 3980,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.98,
+          "marca": "MAYAGUEZ",
+          "producto": "Azúcar MAYAGUEZ blanca (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 2500,
+          "precio_regular": 11250,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.5,
+          "marca": "RIOPAILA",
+          "producto": "Azúcar Riopaila blanca x2500g"
+        },
+        "olimpica": {
+          "presentacion": 2500,
+          "precio_regular": 9900,
+          "precio_oferta": null,
+          "precio_por_unidad": 3.96,
+          "marca": "Olimpica",
+          "producto": "Azúcar Olimpica Blanca 2,5 Kg"
         }
       }
     },
@@ -819,6 +2453,78 @@
           "precio_por_unidad": 10.245,
           "marca": "DELIPANELA",
           "producto": "Panela Partida Delipanela 2000g"
+        },
+        "olimpica": {
+          "presentacion": 900,
+          "precio_regular": 6290,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.9889,
+          "marca": "Olimpica",
+          "producto": "Panela Olimpica 900 G"
+        }
+      }
+    },
+    {
+      "id": "cafe_molido",
+      "nombre": "Café molido",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 500,
+          "precio_regular": 25100,
+          "precio_oferta": null,
+          "precio_por_unidad": 50.2,
+          "marca": "CORDOBA",
+          "producto": "Café CORDOBA molido (500  gr)"
+        },
+        "jumbo": {
+          "presentacion": 600,
+          "precio_regular": 29190,
+          "precio_oferta": null,
+          "precio_por_unidad": 48.65,
+          "marca": "LUKAFE",
+          "producto": "Café Lukafe Molido Intenso x600g"
+        },
+        "olimpica": {
+          "presentacion": 400,
+          "precio_regular": 15990,
+          "precio_oferta": null,
+          "precio_por_unidad": 39.975,
+          "marca": "Olimpica",
+          "producto": "Café Olimpica Molido 400 G"
+        }
+      }
+    },
+    {
+      "id": "chocolate_mesa",
+      "nombre": "Chocolate de mesa",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 400,
+          "precio_regular": 13400,
+          "precio_oferta": null,
+          "precio_por_unidad": 33.5,
+          "marca": "LUKER",
+          "producto": "Chocolate LUKER mesa tradicional con azúcar morena (400  gr)"
+        },
+        "jumbo": {
+          "presentacion": 250,
+          "precio_regular": 6590,
+          "precio_oferta": null,
+          "precio_por_unidad": 26.36,
+          "marca": "MAXIMA MP",
+          "producto": "Chocolate de mesa Máxima con azúcar tradicional x250g"
+        },
+        "olimpica": {
+          "presentacion": 500,
+          "precio_regular": 11190,
+          "precio_oferta": null,
+          "precio_por_unidad": 22.38,
+          "marca": "Medalla De Oro",
+          "producto": "Chocolate de Mesa Medalla de Oro con Azúcar Clavo y Canela 500 G"
         }
       }
     },
@@ -843,6 +2549,142 @@
           "precio_por_unidad": 11.976,
           "marca": "SAN JORGE",
           "producto": "Salsa Tomate San Jorge Doy Pack X 1000g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 12990,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.99,
+          "marca": "Bary",
+          "producto": "Salsa Bary de Tomate 1000 G"
+        }
+      }
+    },
+    {
+      "id": "pasta_tomate",
+      "nombre": "Pasta de tomate",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 200,
+          "precio_regular": 5000,
+          "precio_oferta": null,
+          "precio_por_unidad": 25.0,
+          "marca": "FRESCAMPO",
+          "producto": "Pasta de tomate FRESCAMPO doy pack (200  gr)"
+        },
+        "jumbo": {
+          "presentacion": 200,
+          "precio_regular": 7390,
+          "precio_oferta": 5912,
+          "precio_por_unidad": 29.56,
+          "marca": "SAN JORGE",
+          "producto": "Pasta Tomate San Jorge Doy Pack X 200g"
+        },
+        "olimpica": {
+          "presentacion": 200,
+          "precio_regular": 2800,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.0,
+          "marca": "Olimpica",
+          "producto": "Pasta Olimpica de Tomate 200 G"
+        }
+      }
+    },
+    {
+      "id": "mayonesa",
+      "nombre": "Mayonesa",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 1000,
+          "precio_regular": 19200,
+          "precio_oferta": 11990,
+          "precio_por_unidad": 11.99,
+          "marca": "BARY",
+          "producto": "Mayonesa BARY doy pack (1000  gr)"
+        },
+        "jumbo": {
+          "presentacion": 200,
+          "precio_regular": 5450,
+          "precio_oferta": 4360,
+          "precio_por_unidad": 21.8,
+          "marca": "SAN JORGE",
+          "producto": "Salsa Tomate Doy Pack X 200g"
+        },
+        "olimpica": {
+          "presentacion": 1000,
+          "precio_regular": 14990,
+          "precio_oferta": null,
+          "precio_por_unidad": 14.99,
+          "marca": "Bary",
+          "producto": "MAYONESA BARY D/PACK 1 kg"
+        }
+      }
+    },
+    {
+      "id": "vinagre_blanco",
+      "nombre": "Vinagre blanco",
+      "categoria": "despensa",
+      "unidad_base": "ml",
+      "precios": {
+        "carulla": {
+          "presentacion": 3000,
+          "precio_regular": 7480,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.4933,
+          "marca": "FRESCAMPO",
+          "producto": "Vinagre FRESCAMPO Blanco (3000  ml)"
+        },
+        "jumbo": {
+          "presentacion": 20000,
+          "precio_regular": 54490,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.7245,
+          "marca": "MAXIMA MP",
+          "producto": "Vinagre Maxima Blanco 20L"
+        },
+        "olimpica": {
+          "presentacion": 2000,
+          "precio_regular": 5500,
+          "precio_oferta": null,
+          "precio_por_unidad": 2.75,
+          "marca": "Medalla De Oro",
+          "producto": "Vinagre Medalla de Oro Blanco 2 Lt"
+        }
+      }
+    },
+    {
+      "id": "maiz_tierno",
+      "nombre": "Maíz tierno en lata",
+      "categoria": "despensa",
+      "unidad_base": "g",
+      "precios": {
+        "carulla": {
+          "presentacion": 280,
+          "precio_regular": 6600,
+          "precio_oferta": null,
+          "precio_por_unidad": 23.5714,
+          "marca": "LA CORUNA",
+          "producto": "Maíz LA CORUNA tierno lata (280  gr)"
+        },
+        "jumbo": {
+          "presentacion": 600,
+          "precio_regular": 16590,
+          "precio_oferta": null,
+          "precio_por_unidad": 27.65,
+          "marca": "SAN JORGE",
+          "producto": "Maiz San Jorge Tierno x600grs"
+        },
+        "olimpica": {
+          "presentacion": 425,
+          "precio_regular": 5190,
+          "precio_oferta": null,
+          "precio_por_unidad": 12.2118,
+          "marca": "Royal Garden",
+          "producto": "Maíz Royal Garden Tierno 425 G"
         }
       }
     }
