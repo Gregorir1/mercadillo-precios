@@ -17,6 +17,8 @@ HEADERS = {
 TIENDAS_VTEX = {
     "carulla": "https://www.carulla.com",
     "jumbo": "https://www.tiendasjumbo.co",
+    "olimpica": "https://www.olimpica.com",
+    "makro": "https://tienda.makro.com.co",
 }
 
 INGREDIENTES = [
@@ -181,10 +183,10 @@ def main():
     previos = cargar_datos_previos()
     mapa_previos = {item["id"]: item for item in previos.get("ingredientes", [])}
 
-    resultado = {
+   resultado = {
         "ultima_actualizacion": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "moneda": "COP",
-        "tiendas": ["carulla", "jumbo"],
+        "tiendas": ["carulla", "jumbo", "olimpica", "makro"],
         "ingredientes": [],
     }
 
