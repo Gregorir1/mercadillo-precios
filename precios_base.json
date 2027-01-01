@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-31 15:52",
+  "ultima_actualizacion": "2027-01-01 16:12",
   "moneda": "COP",
   "tiendas": [
     "carulla",
@@ -39,8 +39,8 @@
         "carulla": {
           "presentacion": 1000,
           "precio_regular": 15900,
-          "precio_oferta": null,
-          "precio_por_unidad": 15.9,
+          "precio_oferta": 11925,
+          "precio_por_unidad": 11.925,
           "marca": "EL BUCANERO",
           "producto": "Pechuga de pollo EL BUCANERO marinada"
         },
@@ -189,12 +189,12 @@
           "producto": "Arroz FRESCAMPO blanco (5000  gr)"
         },
         "jumbo": {
-          "presentacion": 3000,
-          "precio_regular": 9890,
+          "presentacion": 5000,
+          "precio_regular": 15990,
           "precio_oferta": null,
-          "precio_por_unidad": 3.2967,
+          "precio_por_unidad": 3.198,
           "marca": "MAXIMA",
-          "producto": "Arroz Máxima Blanco x3000grs"
+          "producto": "Arroz Máxima Blanco x5000grs"
         }
       }
     },
@@ -206,11 +206,11 @@
       "precios": {
         "carulla": {
           "presentacion": 1000,
-          "precio_regular": 8040,
-          "precio_oferta": 5350,
-          "precio_por_unidad": 5.35,
-          "marca": "DORIA",
-          "producto": "Pastas DORIA spaghetti clásico (1000  gr)"
+          "precio_regular": 5280,
+          "precio_oferta": 4176,
+          "precio_por_unidad": 4.176,
+          "marca": "RIOKA",
+          "producto": "Pastas RIOKA spaghetti (1000  gr)"
         },
         "jumbo": {
           "presentacion": 1000,
@@ -229,20 +229,20 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 2500,
-          "precio_regular": 16460,
+          "presentacion": 1000,
+          "precio_regular": 6580,
           "precio_oferta": null,
-          "precio_por_unidad": 6.584,
-          "marca": "CARULLA",
-          "producto": "PAPA PASTUSA CARULLA 2500  gr"
+          "precio_por_unidad": 6.58,
+          "marca": "SM",
+          "producto": "Papa Pastusa Granel"
         },
         "jumbo": {
-          "presentacion": 5000,
-          "precio_regular": 35980,
+          "presentacion": 2500,
+          "precio_regular": 17690,
           "precio_oferta": null,
-          "precio_por_unidad": 7.196,
+          "precio_por_unidad": 7.076,
           "marca": "MAXIMA MP",
-          "producto": "Papa pastusa x5000gr"
+          "producto": "Papa pastusa x 2500gr"
         }
       }
     },
@@ -398,9 +398,9 @@
       "precios": {
         "carulla": {
           "presentacion": 130,
-          "precio_regular": 1820,
+          "precio_regular": 2180,
           "precio_oferta": null,
-          "precio_por_unidad": 14.0,
+          "precio_por_unidad": 16.7692,
           "marca": "SM",
           "producto": "Tomate Chonto   1  und"
         },
@@ -566,9 +566,9 @@
       "precios": {
         "carulla": {
           "presentacion": 1,
-          "precio_regular": 3780,
+          "precio_regular": 6120,
           "precio_oferta": null,
-          "precio_por_unidad": 3780.0,
+          "precio_por_unidad": 6120.0,
           "marca": "SM",
           "producto": "Lechuga Batavia  1  und"
         },
@@ -590,9 +590,9 @@
       "precios": {
         "carulla": {
           "presentacion": 120,
-          "precio_regular": 700,
+          "precio_regular": 840,
           "precio_oferta": null,
-          "precio_por_unidad": 5.8333,
+          "precio_por_unidad": 7.0,
           "marca": "SM",
           "producto": "Banano   1  und"
         },
@@ -613,12 +613,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 500,
-          "precio_regular": 2000,
-          "precio_oferta": null,
-          "precio_por_unidad": 4.0,
-          "marca": "FRESCAMPO",
-          "producto": "Agua FRESCAMPO sabor limón  (400  ml)"
+          "presentacion": 1000,
+          "precio_regular": 4380,
+          "precio_oferta": 2628,
+          "precio_por_unidad": 2.628,
+          "marca": "TAEQ",
+          "producto": "Limón Tahití Malla TAEQ 1000  gr"
         },
         "jumbo": {
           "presentacion": 2000,
@@ -638,9 +638,9 @@
       "precios": {
         "carulla": {
           "presentacion": 1500,
-          "precio_regular": 11400,
+          "precio_regular": 9080,
           "precio_oferta": null,
-          "precio_por_unidad": 7.6,
+          "precio_por_unidad": 6.0533,
           "marca": "SM",
           "producto": "Papaya Común   1  und"
         },
@@ -670,9 +670,9 @@
         },
         "jumbo": {
           "presentacion": 900,
-          "precio_regular": 3490,
+          "precio_regular": 3190,
           "precio_oferta": null,
-          "precio_por_unidad": 3.8778,
+          "precio_por_unidad": 3.5444,
           "marca": "MAXIMA MP",
           "producto": "Leche Entera Máxima Bolsa x900ml"
         }
@@ -709,12 +709,12 @@
       "unidad_base": "ml",
       "precios": {
         "carulla": {
-          "presentacion": 1700,
-          "precio_regular": 27800,
-          "precio_oferta": 22240,
-          "precio_por_unidad": 13.0824,
-          "marca": "FINESSE",
-          "producto": "Yogurt FINESSE natural botella (1700  gr)"
+          "presentacion": 973,
+          "precio_regular": 16100,
+          "precio_oferta": null,
+          "precio_por_unidad": 16.5468,
+          "marca": "TAEQ",
+          "producto": "Yogurt TAEQ natural botella (973.71  ml)"
         },
         "jumbo": {
           "presentacion": 1750,
@@ -805,12 +805,12 @@
       "unidad_base": "g",
       "precios": {
         "carulla": {
-          "presentacion": 830,
-          "precio_regular": 6900,
+          "presentacion": 912,
+          "precio_regular": 7300,
           "precio_oferta": null,
-          "precio_por_unidad": 8.3133,
+          "precio_por_unidad": 8.0044,
           "marca": "PANELA TRADICIÓN DEL CAMPO",
-          "producto": "Panela Redonda x 2 Und PANELA TRADICIÓN DEL CAMPO 830  gr"
+          "producto": "Panela Fraccionada x 8 Und PANELA TRADICIÓN DEL CAMPO 912  gr"
         },
         "jumbo": {
           "presentacion": 2000,
