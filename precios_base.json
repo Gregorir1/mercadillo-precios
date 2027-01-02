@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-01 12:23",
+  "ultima_actualizacion": "2027-01-02 14:55",
   "moneda": "COP",
   "tiendas": [
     "carulla",
@@ -145,8 +145,8 @@
         "carulla": {
           "presentacion": 450,
           "precio_regular": 13650,
-          "precio_oferta": null,
-          "precio_por_unidad": 30.3333,
+          "precio_oferta": 11602,
+          "precio_por_unidad": 25.7822,
           "marca": "FRESCAMPO",
           "producto": "Molida de res FRESCAMPO fresca (450  gr)"
         },
@@ -177,8 +177,8 @@
         "carulla": {
           "presentacion": 500,
           "precio_regular": 77200,
-          "precio_oferta": null,
-          "precio_por_unidad": 154.4,
+          "precio_oferta": 65620,
+          "precio_por_unidad": 131.24,
           "marca": "SM",
           "producto": "Carne  chata en filete"
         },
@@ -225,8 +225,8 @@
         "carulla": {
           "presentacion": 500,
           "precio_regular": 23980,
-          "precio_oferta": null,
-          "precio_por_unidad": 47.96,
+          "precio_oferta": 20383,
+          "precio_por_unidad": 40.766,
           "marca": "SM",
           "producto": "Lomo de cerdo o cañón  refrigerado"
         },
@@ -401,8 +401,8 @@
         "olimpica": {
           "presentacion": 1000,
           "precio_regular": 58900,
-          "precio_oferta": 47120,
-          "precio_por_unidad": 47.12,
+          "precio_oferta": null,
+          "precio_por_unidad": 58.9,
           "marca": "Sin Marca",
           "producto": "Filete de Róbalo Fresca 1 Kg"
         }
@@ -456,11 +456,11 @@
         },
         "olimpica": {
           "presentacion": 160,
-          "precio_regular": 7090,
-          "precio_oferta": 4963,
-          "precio_por_unidad": 31.0188,
-          "marca": "Bary",
-          "producto": "ATUN BARY LOMO ACEITE GIRASOL 160g"
+          "precio_regular": 5100,
+          "precio_oferta": 4390,
+          "precio_por_unidad": 27.4375,
+          "marca": "Dicomer",
+          "producto": "ATUN DICOMER LOMOS EN ACEITE DE GIRASOL X 160G"
         }
       }
     },
@@ -633,8 +633,8 @@
         "carulla": {
           "presentacion": 1000,
           "precio_regular": 5280,
-          "precio_oferta": 4176,
-          "precio_por_unidad": 4.176,
+          "precio_oferta": 5220,
+          "precio_por_unidad": 5.22,
           "marca": "RIOKA",
           "producto": "Pastas RIOKA spaghetti (1000  gr)"
         },
@@ -728,9 +728,9 @@
         },
         "jumbo": {
           "presentacion": 1500,
-          "precio_regular": 18380,
+          "precio_regular": 18280,
           "precio_oferta": null,
-          "precio_por_unidad": 12.2533,
+          "precio_por_unidad": 12.1867,
           "marca": "CENCOSUD",
           "producto": "Papa Criolla x 1500gr"
         },
@@ -863,12 +863,12 @@
           "producto": "Arepas Doña Lucha Maíz Integral x5un. x450g"
         },
         "olimpica": {
-          "presentacion": 10,
-          "precio_regular": 7400,
+          "presentacion": 12,
+          "precio_regular": 11000,
           "precio_oferta": null,
-          "precio_por_unidad": 740.0,
+          "precio_por_unidad": 916.6667,
           "marca": "Sary",
-          "producto": "Arepa Sary Maíz Med 700 G X10 Unds"
+          "producto": "AREPA SARY MAIZ CRUNCH P/MICRO X12 360g"
         }
       }
     },
@@ -959,12 +959,12 @@
           "producto": "Frijol Cuisine&Co cargamanto rojo x1000g"
         },
         "olimpica": {
-          "presentacion": 1000,
-          "precio_regular": 12250,
-          "precio_oferta": null,
-          "precio_por_unidad": 12.25,
+          "presentacion": 500,
+          "precio_regular": 6200,
+          "precio_oferta": 4960,
+          "precio_por_unidad": 9.92,
           "marca": "Olimpica",
-          "producto": "Frijol Olimpica Cargamanto Rojo 1 Kg"
+          "producto": "Frijol Olimpica Cargamanto Rojo 500 G"
         }
       }
     },
@@ -1328,9 +1328,9 @@
       "precios": {
         "carulla": {
           "presentacion": 100,
-          "precio_regular": 2400,
+          "precio_regular": 2020,
           "precio_oferta": null,
-          "precio_por_unidad": 24.0,
+          "precio_por_unidad": 20.2,
           "marca": "SM",
           "producto": "CILANTRO  100  gr"
         },
@@ -1680,19 +1680,19 @@
       "precios": {
         "carulla": {
           "presentacion": 120,
-          "precio_regular": 840,
+          "precio_regular": 980,
           "precio_oferta": null,
-          "precio_por_unidad": 7.0,
+          "precio_por_unidad": 8.1667,
           "marca": "SM",
           "producto": "Banano   1  und"
         },
         "jumbo": {
           "presentacion": 500,
-          "precio_regular": 4280,
+          "precio_regular": 4390,
           "precio_oferta": null,
-          "precio_por_unidad": 8.56,
-          "marca": "CENCOSUD",
-          "producto": "Banano Urabá x 500 gr"
+          "precio_por_unidad": 8.78,
+          "marca": "RAN",
+          "producto": "Bebida Ran Hidratante Naranja Banano 500ml"
         },
         "olimpica": {
           "presentacion": 500,
@@ -1872,9 +1872,9 @@
       "precios": {
         "carulla": {
           "presentacion": 1000,
-          "precio_regular": 4200,
-          "precio_oferta": 3360,
-          "precio_por_unidad": 3.36,
+          "precio_regular": 4400,
+          "precio_oferta": null,
+          "precio_por_unidad": 4.4,
           "marca": "POSTOBON ACQUA",
           "producto": "Bebida gasificada POSTOBON ACQUA manzana botella (1500  ml)"
         },
@@ -1889,8 +1889,8 @@
         "olimpica": {
           "presentacion": 1000,
           "precio_regular": 14980,
-          "precio_oferta": null,
-          "precio_por_unidad": 14.98,
+          "precio_oferta": 10486,
+          "precio_por_unidad": 10.486,
           "marca": "SIN MARCA 2",
           "producto": "MANZANA NACIONAL ROJA"
         }
@@ -1919,12 +1919,12 @@
           "producto": "Naranja Valencia x6kg"
         },
         "olimpica": {
-          "presentacion": 10000,
-          "precio_regular": 9990,
+          "presentacion": 2500,
+          "precio_regular": 9900,
           "precio_oferta": null,
-          "precio_por_unidad": 0.999,
+          "precio_por_unidad": 3.96,
           "marca": "Sin Marca",
-          "producto": "Naranja Valencia 10 Kg"
+          "producto": "Naranja Olimpica 2,5 Kg"
         }
       }
     },
@@ -1969,8 +1969,8 @@
         "carulla": {
           "presentacion": 500,
           "precio_regular": 3200,
-          "precio_oferta": 2560,
-          "precio_por_unidad": 5.12,
+          "precio_oferta": null,
+          "precio_por_unidad": 6.4,
           "marca": "HIT",
           "producto": "Refresco HIT lulo botella  (500  ml)"
         },
@@ -2121,8 +2121,8 @@
         "carulla": {
           "presentacion": 600,
           "precio_regular": 15900,
-          "precio_oferta": 11130,
-          "precio_por_unidad": 18.55,
+          "precio_oferta": null,
+          "precio_por_unidad": 26.5,
           "marca": "CENTURION",
           "producto": "Queso Mozzarella CENTURION Bloque (600  gr)"
         },
@@ -2201,8 +2201,8 @@
         "olimpica": {
           "presentacion": 400,
           "precio_regular": 7500,
-          "precio_oferta": 5625,
-          "precio_por_unidad": 14.0625,
+          "precio_oferta": null,
+          "precio_por_unidad": 18.75,
           "marca": "Los Campanos",
           "producto": "SUERO COSTEÑO LOS CAMPANOS 400g"
         }
@@ -2424,11 +2424,11 @@
         },
         "olimpica": {
           "presentacion": 2500,
-          "precio_regular": 9900,
-          "precio_oferta": null,
-          "precio_por_unidad": 3.96,
-          "marca": "Olimpica",
-          "producto": "Azúcar Olimpica Blanca 2,5 Kg"
+          "precio_regular": 11500,
+          "precio_oferta": 9200,
+          "precio_por_unidad": 3.68,
+          "marca": "Rebajon",
+          "producto": "Azúcar Mayagüez Blanca 2,5 Kg"
         }
       }
     },
@@ -2457,8 +2457,8 @@
         "olimpica": {
           "presentacion": 900,
           "precio_regular": 6290,
-          "precio_oferta": null,
-          "precio_por_unidad": 6.9889,
+          "precio_oferta": 5032,
+          "precio_por_unidad": 5.5911,
           "marca": "Olimpica",
           "producto": "Panela Olimpica 900 G"
         }
@@ -2472,9 +2472,9 @@
       "precios": {
         "carulla": {
           "presentacion": 500,
-          "precio_regular": 25100,
+          "precio_regular": 24100,
           "precio_oferta": null,
-          "precio_por_unidad": 50.2,
+          "precio_por_unidad": 48.2,
           "marca": "CORDOBA",
           "producto": "Café CORDOBA molido (500  gr)"
         },
